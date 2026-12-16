@@ -9,8 +9,8 @@ title: Home
 			<img id="intro-image" src="/images/portrait.jpg"></div>
 		<div id="intro-title-text-wrapper">
 			<h1 id="intro-title">Hi, I'm Weiran Yao</h1>
-			<div id="intro-subtitle">I'm Co-Founder & Chief AI Officer</div>
-			<div id="intro-subtitle">at actAVA</div>
+			<div id="intro-subtitle">I'm Co-Founder & Chief Technology Officer</div>
+			<div id="intro-subtitle">at ACTAVA</div>
 			<div id="intro-title-socials">
 				{% for link in site.data.social-links %}
 					{% if link.on-homepage == true %}
@@ -31,7 +31,7 @@ title: Home
 	</div>
 	<div style="height: 1rem"></div>
 	<div>
-		I co-founded <img class="intro-logo" style="height: 15px; width: auto; padding-bottom: 2px;" src="/images/actava-icon.svg"> <a href="https://www.actava.ai/"><b>actAVA</b></a> and own its AI organization. actAVA is a <span class="cv-vis">workflow-to-model learning platform</span> for healthcare: we give enterprises <span class="cv-vis">agentic sovereignty</span> — the ability to build, test, and own their AI agents and models.
+		I co-founded <img class="intro-logo" style="height: 15px; width: auto; padding-bottom: 2px;" src="/images/actava-icon.svg"> <a href="https://www.actava.ai/"><b>ACTAVA</b></a> and lead its technology and AI as CTO. ACTAVA is a <span class="cv-vis">workflow-to-model learning platform</span> for healthcare: we give enterprises <span class="cv-vis">agentic sovereignty</span> — the ability to build, test, and own their AI agents and models.
 	</div>
 	<div style="height: 1rem"></div>
 	<div>
