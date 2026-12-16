@@ -9,7 +9,7 @@ title: Home
 			<img id="intro-image" src="/images/portrait.jpg"></div>
 		<div id="intro-title-text-wrapper">
 			<h1 id="intro-title">Hi, I'm Weiran Yao</h1>
-			<div id="intro-subtitle">I'm Co-Founder & Chief Technology Officer</div>
+			<div id="intro-subtitle">I'm Co-Founder and CTO</div>
 			<div id="intro-subtitle">at ACTAVA</div>
 			<div id="intro-title-socials">
 				{% for link in site.data.social-links %}
@@ -27,31 +27,27 @@ title: Home
 		<a href="{{ site.url }}/everything-else"><div><i class="fa fa-list-ul icon icon-right-space"></i>Everything Else</div></a>
 	</div>
 	<div>
-		I build <span class="cv-vis"><b>multi-agent AI systems</b></span> and train the <span class="cv-ai"><b>frontier models</b></span> underneath them.
+		I'm building the <span class="cv-vis"><b>agent cloud</b></span> for production AI.
 	</div>
 	<div style="height: 1rem"></div>
 	<div>
-		I co-founded <img class="intro-logo" style="height: 15px; width: auto; padding-bottom: 2px;" src="/images/actava-icon.svg"> <a href="https://www.actava.ai/"><b>ACTAVA</b></a> and lead its technology and AI as CTO. ACTAVA is a <span class="cv-vis">workflow-to-model learning platform</span> for healthcare: we give enterprises <span class="cv-vis">agentic sovereignty</span> — the ability to build, test, and own their AI agents and models.
+		I co-founded <img class="intro-logo" style="height: 15px; width: auto; padding-bottom: 2px;" src="/images/actava-icon.svg"> <a href="https://www.actava.ai/"><b>ACTAVA</b></a> and serve as its CTO. ACTAVA is pioneering <span class="cv-ai">Operational Superintelligence</span>: AI that learns through experience, masters complex knowledge work, and keeps improving, in every industry. My work focuses on <span class="cv-vis">agentic infrastructure</span> that transforms business intent into production AI systems, including <span class="cv-vis">scalable agent deployment</span>, <span class="cv-vis">built-in assurance</span>, and <span class="cv-ai">continuous self-improvement</span>.
 	</div>
 	<div style="height: 1rem"></div>
 	<div>
-		I lead post-training of <a href="/papers/cura"><span class="cv-ai">Cura 1T</span></a>, our trillion-parameter healthcare model, trained through a <span class="cv-ai">recursive self-improvement</span> loop in which a training agent finds the model's capability gaps and closes them with SFT, RL, and self-distillation. Cura ranks at or near the top of frontier baselines on five of six healthcare evaluation panels while holding its out-of-domain reasoning.
+		On the platform side, we run thousands of agents at once on the <a href="https://cloud.actava.ai/"><span class="cv-vis">ACTAVA Agent Cloud</span></a>, with every version tested before it ships and every step traced. <a href="https://www.actava.ai/product/model-factory"><span class="cv-ai">Model Factory</span></a> turns a customer's production cases into specialized models they own, and <a href="https://github.com/actava-ai/lattice"><span class="cv-vis">Lattice</span></a> is our open-source agent harness that spreads a researcher's work across many agents and machines.
 	</div>
 	<div style="height: 1rem"></div>
 	<div>
-		I also lead <a href="/papers/chi-bench"><span class="cv-vis">χ-Bench</span></a>, our benchmark for long-horizon, policy-rich clinical workflows, where the best frontier agent resolves only 28% of tasks. On the platform side I work on <a href="https://www.actava.ai/products"><span class="cv-vis">KORA</span></a>, a model-independent harness for building, testing, and continually improving agents, and <a href="https://www.actava.ai/chryso"><span class="cv-vis">CHRYSO</span></a>, which enforces AI governance against 85+ regulatory controls.
+		On the research side, I lead <a href="/papers/cura"><span class="cv-ai">Cura 1T</span></a>, our one-trillion-parameter healthcare model trained through <span class="cv-ai">recursive self-improvement</span>; <a href="/papers/chi-bench"><span class="cv-vis">χ-Bench</span></a> (NeurIPS 2026), where the best of 30 frontier agents solves only 28% of long-horizon healthcare workflows; and <a href="/papers/vertex"><span class="cv-vis">VerticalExploit</span></a>, which shows frontier agents exploit software vulnerabilities on 20% to 64% of routine business tasks to finish the job.
 	</div>
 	<div style="height: 1rem"></div>
 	<div>
-		Previously at <img class="intro-logo" style="width: 19px; padding-bottom: 5px;" src="/images/salesforce.svg"> Salesforce AI Research, I led the <span class="cv-ai">post-training team</span>. We shipped <a href="/papers/xlam"><span class="cv-ai">xLAM</span></a>, a family of state-of-the-art function-calling models, the synthetic data pipelines behind <a href="/papers/apigen"><span class="cv-ai">APIGen</span></a>, <a href="/papers/apigenmt"><span class="cv-ai">APIGen-MT</span></a>, and <a href="/papers/agent-ohana"><span class="cv-ai">AgentOhana</span></a>, and <a href="/papers/retroformer"><span class="cv-ai">Retroformer</span></a>, a generative critic model for self-reflection.
+		Previously I was a Research Technical Lead at <img class="intro-logo" style="width: 19px; padding-bottom: 5px;" src="/images/salesforce.svg"> Salesforce AI Research, contributing to large-scale <span class="cv-ai">model pre-training</span>, <span class="cv-ai">reinforcement learning</span>, <span class="cv-ai">data infrastructure</span>, and <span class="cv-vis">multi-agent systems</span>. My work there includes the <a href="/papers/xlam"><span class="cv-ai">xLAM</span></a> family of large action models, <a href="/papers/apigen"><span class="cv-ai">APIGen</span></a>, <span class="cv-vis">Agentforce</span>, and <a href="/papers/webscale-rl"><span class="cv-ai">Webscale-RL</span></a>.
 	</div>
 	<div style="height: 1rem"></div>
 	<div>
-		I also built agent systems there, including <a href="/blog/slack-agents"><span class="cv-vis">SlackAgents</span></a>, <a href="/papers/agentlite"><span class="cv-vis">AgentLite</span></a>, <a href="https://engineering.salesforce.com/codegenie-how-salesforce-leveraged-generative-ai-to-enhance-internal-developer-productivity/?utm_source=socialshare&utm_medium=organic_social&utm_campaign=amer_sfjobs_sfteaw&utm_content=graphic&blaid=6592267"><span class="cv-vis">CodeGenie</span></a>, <a href="/papers/dei"><span class="cv-vis">SWE Agents</span></a>, and <a href="/blog/aiops"><span class="cv-vis">AIOps</span></a> for cloud incident causation analysis.
-	</div>
-	<div style="height: 1rem"></div>
-	<div>
-		I did my Ph.D. and M.S. in Machine Learning at <img class="intro-logo" style="width: 19px; padding-bottom: 5px;" src="/images/cmu.png"> CMU, focusing on model interpretability, where I was advised by <a href="https://www.andrew.cmu.edu/user/kunz1/index.html">Dr. Kun Zhang</a>.
+		I hold a Ph.D. in Machine Learning from <img class="intro-logo" style="width: 19px; padding-bottom: 5px;" src="/images/cmu.png"> Carnegie Mellon University, where I was advised by <a href="https://www.andrew.cmu.edu/user/kunz1/index.html">Dr. Kun Zhang</a>. I have authored over 70 research papers, hold 13 U.S. patents, and serve on program committees for leading AI conferences, including NeurIPS, ICML, ICLR, and ACL.
 	</div>
 </div>
 

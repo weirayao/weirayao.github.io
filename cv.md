@@ -8,7 +8,7 @@ jsarr:
 
 <h1 id="cv-title"><a href="{{ site.url }}">Weiran Yao</a></h1>
 
-<p id="cv-subtitle"><i>Co-Founder & Chief Technology Officer, ACTAVA (<span class="cv-vis">Multi-Agent</span> + <span class="cv-ai">Post-Training</span>)</i></p>
+<p id="cv-subtitle"><i>Co-Founder and CTO, ACTAVA (<span class="cv-vis">Agentic Infrastructure</span> + <span class="cv-ai">Self-Improving AI</span>)</i></p>
 
 <!-- <div id="cv-toc">
 <ul class="cv-description">
@@ -30,7 +30,7 @@ jsarr:
 </div> -->
 
 <div>
-I build <span class="cv-vis">multi-agent AI systems</span> and train the <span class="cv-ai">frontier models</span> underneath them. At <a href="https://www.actava.ai/">ACTAVA</a> I lead technology and AI, including <span class="cv-ai">post-training of Cura 1T</span>, a trillion-parameter healthcare model trained through a human-gated <span class="cv-ai">recursive self-improvement</span> loop, along with <span class="cv-vis">χ-Bench</span>, our benchmark for long-horizon clinical workflows. Previously I led the <span class="cv-ai">post-training team</span> at Salesforce AI Research, shipping the <span class="cv-ai">xLAM</span> function-calling model family, the <span class="cv-ai">synthetic data pipelines</span> behind APIGen and AgentOhana, and agent systems for <span class="cv-vis">software engineering</span> and <span class="cv-vis">the web</span>.
+I'm building the <span class="cv-vis">agent cloud</span> for production AI. As Co-Founder and CTO of <a href="https://www.actava.ai/">ACTAVA</a>, I focus on <span class="cv-vis">agentic infrastructure</span> that transforms business intent into production AI systems, including <span class="cv-vis">scalable agent deployment</span>, <span class="cv-vis">built-in assurance</span>, and <span class="cv-ai">continuous self-improvement</span>, and lead <span class="cv-ai">Cura 1T</span>, <span class="cv-vis">χ-Bench</span>, and <span class="cv-vis">VerticalExploit</span>. Previously I was a Research Technical Lead at Salesforce AI Research, contributing to large-scale <span class="cv-ai">model pre-training</span>, <span class="cv-ai">reinforcement learning</span>, <span class="cv-ai">data infrastructure</span>, and <span class="cv-vis">multi-agent systems</span>; my work there includes the xLAM family of large action models, APIGen, Agentforce, and Webscale-RL. I hold a Ph.D. in Machine Learning from Carnegie Mellon University, have authored over 70 research papers, and hold 13 U.S. patents.
 </div>
 
 <div class="cv-spacer"></div>
