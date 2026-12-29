@@ -8,7 +8,7 @@ lang: zh-CN
 person-schema: true
 ---
 
-<img src="/images/portrait.jpg" alt="姚巍然（Weiran Yao），ACTAVA 联合创始人兼 CTO" style="width: 160px; border-radius: 50%;">
+<img src="/images/weiran-yao.jpg" alt="姚巍然（Weiran Yao），ACTAVA 联合创始人兼 CTO" style="width: 220px; height: 220px; border-radius: 12px;">
 
 姚巍然（Weiran Yao），[ACTAVA](https://www.actava.ai/) 联合创始人兼 CTO，致力于打造面向生产环境的智能体云（Agent Cloud），让企业的业务需求变成可靠运行的 AI 系统。研究方向包括 AI 智能体、强化学习、大模型训练与智能体评测。
 

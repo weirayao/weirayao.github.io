@@ -20,6 +20,7 @@
   <title>{{ seo_title | escape }}</title>
   <meta name="description" content="{{ seo_description | escape }}" />
   <meta name="author" content="Weiran Yao (姚巍然)" />
+  <meta name="robots" content="max-image-preview:large" />
 
   <!-- Share card -->
   <meta name="twitter:card" content="summary" />
@@ -30,7 +31,7 @@
   <meta property="og:url" content="{{ seo_url }}" />
   <meta property="og:title" content="{{ seo_title | escape }}" />
   <meta property="og:description" content="{{ seo_description | escape }}" />
-  <meta property="og:image" content="{{ '/images/portrait.jpg' | absolute_url }}" />
+  <meta property="og:image" content="{{ '/images/weiran-yao.jpg' | absolute_url }}" />
 
   {% if page.title == "Home" or page.person-schema %}
   <!-- Tells search engines who this page is about -->
@@ -45,7 +46,7 @@
       "name": "Weiran Yao",
       "alternateName": ["姚巍然", "Yao Weiran"],
       "url": "https://weirayao.github.io/",
-      "image": "https://weirayao.github.io/images/portrait.jpg",
+      "image": "https://weirayao.github.io/images/weiran-yao.jpg",
       "jobTitle": "Co-Founder and CTO",
       "description": {{ site.description | jsonify }},
       "disambiguatingDescription": "AI agent researcher and co-founder of ACTAVA; not the robotics professor of the same romanized name (姚蔚然) at Harbin Institute of Technology.",

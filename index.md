@@ -6,7 +6,7 @@ title: Home
 <div id="intro-wrapper" class="l-text">
 	<div id="intro-title-wrapper">
 		<div id="intro-image-wrapper">
-			<img id="intro-image" src="/images/portrait.jpg" alt="Weiran Yao (姚巍然), Co-Founder and CTO of ACTAVA"></div>
+			<img id="intro-image" src="/images/weiran-yao.jpg" alt="Weiran Yao (姚巍然), Co-Founder and CTO of ACTAVA"></div>
 		<div id="intro-title-text-wrapper">
 			<h1 id="intro-title">Hi, I'm Weiran Yao</h1>
 			<div id="intro-subtitle" lang="zh-CN">姚巍然</div>
