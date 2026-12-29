@@ -1,10 +1,10 @@
 {% assign data = site.data.people[include.person] %}
-{% if data.picture %}
-    <!-- <a href="{{ data.url }}"> -->
-        <img src="/images/people/{{ data.picture }}" class="author-image">
-    <!-- </a> -->
+{% if data.me %}
+    <a href="/photo/" aria-label="Photo and bio of Weiran Yao (姚巍然)" title="Photo and bio of Weiran Yao">
+        <img src="/images/weiran-yao.jpg" width="1200" height="1200" alt="Weiran Yao (姚巍然)" class="author-image" loading="lazy">
+    </a>
+{% elsif data.picture %}
+    <img src="/images/people/{{ data.picture }}" class="author-image" alt="">
 {% else %}
-    <!-- <a href="{{ data.url }}"> -->
-        <img src="/images/people/person.png" class="author-image">
-    <!-- </a> -->
+    <img src="/images/people/person.png" class="author-image" alt="">
 {% endif %}

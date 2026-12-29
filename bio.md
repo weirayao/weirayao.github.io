@@ -1,9 +1,16 @@
 ---
 layout: page
-title: Bio
+title: Weiran Yao (姚巍然)
+seo-title: Weiran Yao (姚巍然) | Biography and Research at ACTAVA
+description: Biography of Weiran Yao, co-founder and CTO of ACTAVA. His work spans AI agents, healthcare AI, and causal representation learning.
 permalink: bio/
 person-schema: true
 ---
+
+<a class="profile-portrait" href="/photo/">
+  <img src="/images/weiran-yao.jpg" width="1200" height="1200" alt="Weiran Yao (姚巍然), Co-Founder and CTO of ACTAVA">
+  Headshot &amp; short bio
+</a>
 
 Dr. Weiran Yao (姚巍然) is Co-Founder and CTO of [ACTAVA](https://www.actava.ai/), where he is building the agent cloud for production AI. ACTAVA is pioneering Operational Superintelligence: AI that learns through experience, masters complex knowledge work, and keeps improving, in every industry. His work focuses on agentic infrastructure that transforms business intent into production AI systems, including scalable agent deployment, built-in assurance, and continuous self-improvement. At ACTAVA he leads Cura 1T, a one-trillion-parameter healthcare model trained through recursive self-improvement, and the benchmarks χ-Bench (NeurIPS 2026) and VerticalExploit. He can be reached at [this Email](mailto:weirayao@gmail.com).
 

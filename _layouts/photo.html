@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="{{ page.lang }}">
+  {% include head.html %}
+  {% assign chinese = false %}
+  {% if page.lang == "zh-CN" %}{% assign chinese = true %}{% endif %}
+  <body>
+    <header>
+      <a class="home" href="{% if chinese %}/zh/{% else %}/{% endif %}">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 12H4m7-7-7 7 7 7"/></svg>
+        {% if chinese %}姚巍然主页{% else %}Weiran Yao{% endif %}
+      </a>
+      <nav aria-label="{% if chinese %}个人链接{% else %}Profile links{% endif %}">
+        <a href="/cv/">{% if chinese %}履历{% else %}CV{% endif %}</a>
+        <a href="mailto:{{ site.author.email }}">{% if chinese %}邮件联系{% else %}Email{% endif %}</a>
+        {% if chinese %}
+        <a href="/photo/" lang="en" hreflang="en">English</a>
+        {% else %}
+        <a href="/zh/photo/" lang="zh-CN" hreflang="zh-CN">中文</a>
+        {% endif %}
+      </nav>
+    </header>
+
+    <main>
+      <article>
+        <figure>
+          <a class="portrait" href="/images/weiran-yao.jpg" aria-label="{% if chinese %}查看姚巍然高清原图{% else %}View the full-size photo of Weiran Yao{% endif %}">
+            <img src="/images/weiran-yao.jpg" alt="{{ page.photo-alt | escape }}" width="1200" height="1200" fetchpriority="high">
+          </a>
+          <figcaption>
+            <span>{% if chinese %}姚巍然（Weiran Yao）{% else %}Weiran Yao <span lang="zh-CN">姚巍然</span>{% endif %}</span>
+            <span>JPG · 1200 × 1200</span>
+          </figcaption>
+        </figure>
+        <div class="identity">
+          <div class="label">{% if chinese %}个人照片与简介{% else %}Photo &amp; bio{% endif %}</div>
+          <h1>{% if chinese %}姚巍然 <span lang="en">Weiran Yao</span>{% else %}Weiran Yao <span lang="zh-CN">姚巍然</span>{% endif %}</h1>
+          <p class="role">{% if chinese %}<a href="https://www.actava.ai/">ACTAVA</a> 联合创始人兼首席技术官{% else %}Co-founder &amp; CTO at <a href="https://www.actava.ai/">ACTAVA</a>{% endif %}</p>
+        </div>
+        <div class="bio">
+          <p id="biography">{{ content | strip }}</p>
+          <div class="actions">
+            <a class="download" href="/images/weiran-yao.jpg" download="weiran-yao.jpg">
+              <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>
+              {% if chinese %}下载高清照片{% else %}Download headshot{% endif %}
+            </a>
+            <button id="copy" type="button" hidden>
+              <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5V3H4v13h1"/></svg>
+              {% if chinese %}复制简介{% else %}Copy bio{% endif %}
+            </button>
+          </div>
+          <span id="status" role="status" aria-live="polite"></span>
+        </div>
+      </article>
+
+      <section aria-labelledby="research">
+        <h2 class="label" id="research">{% if chinese %}代表研究{% else %}Selected research{% endif %}</h2>
+        <ul>
+          {% for project in page.work %}
+          <li>
+            <a href="{{ project.url }}">
+              <strong>{{ project.title }} <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></strong>
+              <span>{{ project.summary }}</span>
+            </a>
+          </li>
+          {% endfor %}
+        </ul>
+      </section>
+    </main>
+    <footer>
+      <a href="{% if chinese %}/zh/{% else %}/bio/{% endif %}">{% if chinese %}详细介绍{% else %}Full bio{% endif %}</a>
+      <a href="https://www.linkedin.com/in/weiranyao">LinkedIn</a>
+      <a href="https://github.com/weirayao">GitHub</a>
+      <a href="https://scholar.google.com/citations?user=rr_leUAAAAAJ">Google Scholar</a>
+    </footer>
+    <script>
+      const copy = document.getElementById('copy');
+      const bio = document.getElementById('biography');
+      const statusText = document.getElementById('status');
+      copy.hidden = false;
+      copy.addEventListener('click', async () => {
+        try {
+          await navigator.clipboard.writeText(bio.textContent.trim());
+          statusText.textContent = '{% if chinese %}简介已复制。{% else %}Bio copied.{% endif %}';
+        } catch {
+          const range = document.createRange();
+          range.selectNodeContents(bio);
+          const selection = window.getSelection();
+          selection.removeAllRanges();
+          selection.addRange(range);
+          statusText.textContent = '{% if chinese %}已选中简介，请手动复制。{% else %}Bio selected. Use your device’s Copy command.{% endif %}';
+        }
+      });
+    </script>
+  </body>
+</html>

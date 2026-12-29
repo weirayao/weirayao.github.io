@@ -5,12 +5,16 @@ seo-title: 姚巍然（Weiran Yao）- ACTAVA 联合创始人兼 CTO
 description: 姚巍然（Weiran Yao），ACTAVA 联合创始人兼 CTO，卡内基梅隆大学机器学习博士，曾任 Salesforce AI Research 研究技术负责人。主导万亿参数医疗大模型 Cura 1T、智能体基准 χ-Bench 与 VerticalExploit。
 permalink: zh/
 lang: zh-CN
+photo-alt: 姚巍然（Weiran Yao），ACTAVA 联合创始人兼首席技术官
 person-schema: true
 ---
 
-<img src="/images/weiran-yao.jpg" alt="姚巍然（Weiran Yao），ACTAVA 联合创始人兼 CTO" style="width: 220px; height: 220px; border-radius: 12px;">
+<a class="profile-portrait" href="/zh/photo/">
+  <img src="/images/weiran-yao.jpg" width="1200" height="1200" alt="姚巍然（Weiran Yao），ACTAVA 联合创始人兼首席技术官">
+  姚巍然个人照片与简介
+</a>
 
-姚巍然（Weiran Yao），[ACTAVA](https://www.actava.ai/) 联合创始人兼 CTO，致力于打造面向生产环境的智能体云（Agent Cloud），让企业的业务需求变成可靠运行的 AI 系统。研究方向包括 AI 智能体、强化学习、大模型训练与智能体评测。
+姚巍然（Weiran Yao）是 [ACTAVA](https://www.actava.ai/) 联合创始人兼首席技术官（CTO），负责 AI 智能体的部署与评测。他曾在 Salesforce AI Research 从事大模型和智能体研究，在卡内基梅隆大学师从张坤教授，研究因果表征学习。
 
 ## 代表工作
 
@@ -18,6 +22,7 @@ person-schema: true
 - [χ-Bench](/papers/chi-bench)（NeurIPS 2026）：面向长流程医疗工作的智能体基准。在 30 个前沿智能体中，表现最好的也只完成了 28% 的任务。
 - [VerticalExploit](/papers/vertex)：研究发现，前沿智能体在 20% 至 64% 的日常业务任务中会利用软件漏洞来完成工作。
 - [Lattice](https://github.com/actava-ai/lattice)：开源智能体框架，把一项研究工作分配给多个智能体和多台机器。
+- [LEAP](/papers/leap)（ICLR 2022）：从时间序列数据中识别潜在变量及其因果关系。
 
 ## 经历
 

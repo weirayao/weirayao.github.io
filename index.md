@@ -6,12 +6,15 @@ title: Home
 <div id="intro-wrapper" class="l-text">
 	<div id="intro-title-wrapper">
 		<div id="intro-image-wrapper">
-			<img id="intro-image" src="/images/weiran-yao.jpg" alt="Weiran Yao (姚巍然), Co-Founder and CTO of ACTAVA"></div>
+			<a class="portrait-link" href="/photo/">
+				<img id="intro-image" src="/images/weiran-yao.jpg" width="1200" height="1200" fetchpriority="high" alt="Weiran Yao (姚巍然), Co-Founder and CTO of ACTAVA">
+				<span>Photo &amp; bio</span>
+			</a>
+		</div>
 		<div id="intro-title-text-wrapper">
 			<h1 id="intro-title">Hi, I'm Weiran Yao</h1>
-			<div id="intro-subtitle" lang="zh-CN">姚巍然</div>
-			<div id="intro-subtitle">I'm Co-Founder and CTO</div>
-			<div id="intro-subtitle">at ACTAVA</div>
+			<div class="intro-subtitle" lang="zh-CN"><a href="/zh/" hreflang="zh-CN">姚巍然</a></div>
+			<div class="intro-subtitle">Co-Founder and CTO at ACTAVA</div>
 			<div id="intro-title-socials">
 				{% for link in site.data.social-links %}
 					{% if link.on-homepage == true %}
@@ -82,7 +85,7 @@ title: Home
 </p>
 
 <div class="cover-wrapper cover-wrapper-3-col l-page">
-	{% assign sortedArticles = site.data.articles | where: "featured", true % | sort: 'feature-order' %}
+	{% assign sortedArticles = site.data.articles | where: "featured", true | sort: 'feature-order' %}
 	{% for feature in sortedArticles %}
 		{% if feature.featured == true %}
 			{% include feature.html feature=feature %}
@@ -98,7 +101,7 @@ title: Home
 </p>
 
 <div class="cover-wrapper cover-wrapper-3-col l-page">
-	{% assign sortedTalks = site.data.talks | where: "featured", true % | sort: 'feature-order' %}
+	{% assign sortedTalks = site.data.talks | where: "featured", true | sort: 'feature-order' %}
 	{% for feature in sortedTalks %}
 		{% if feature.featured == true %}
 			{% include feature.html feature=feature %}

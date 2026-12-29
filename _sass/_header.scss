@@ -4,9 +4,11 @@
     padding-bottom: 0.5rem;
 }
 
-#masthead > h1 {
+#masthead > .site-name {
     grid-column: text-start / 6;
     font-size: 1.25rem;
+    font-weight: 700;
+    line-height: 1.25;
     margin-top: 0rem;
     margin-bottom: 0rem;
     display: flex;
@@ -14,7 +16,7 @@
     justify-content: center;
 }
 
-#masthead > h1 > a {
+#masthead > .site-name > a {
     color: $text-color;
 }
 
@@ -53,7 +55,7 @@ nav > a:hover {
         padding-bottom: 0.5rem;
     }
 
-    #masthead > h1 {
+    #masthead > .site-name {
         grid-column: page;
         margin-top: 0.5rem;
         margin-bottom: 0.5rem;
@@ -62,6 +64,12 @@ nav > a:hover {
     #masthead > nav {
         grid-column: page;
         justify-content: flex-start;
+        flex-wrap: wrap;
     }
 
+}
+
+@media screen and (max-width: 360px) {
+    #masthead nav i { display: none; }
+    #masthead nav > a { flex-grow: 1; }
 }

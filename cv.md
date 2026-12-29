@@ -10,6 +10,8 @@ jsarr:
 
 <p id="cv-subtitle"><i>Co-Founder and CTO, ACTAVA (<span class="cv-vis">Agentic Infrastructure</span> + <span class="cv-ai">Self-Improving AI</span>)</i></p>
 
+<div class="cv-portrait-links"><a href="/photo/">Photo &amp; short bio</a> · <a href="/zh/photo/" lang="zh-CN" hreflang="zh-CN">个人照片与简介</a></div>
+
 <!-- <div id="cv-toc">
 <ul class="cv-description">
 	<li>Education</li>

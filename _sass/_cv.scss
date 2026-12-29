@@ -16,6 +16,11 @@
 	color: $blue;
 }
 
+#cv .cv-portrait-links {
+	margin: .35rem 0 .85rem;
+	a { color: $dark-blue; }
+}
+
 #cv a b {
 	color: $dark-gray;
 }
