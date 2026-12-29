@@ -31,6 +31,10 @@ person-schema: true
 - 卡内基梅隆大学（CMU）机器学习博士，导师为张坤（Kun Zhang）教授。
 - 发表论文 70 余篇，拥有 13 项美国专利。
 
+## 中文文章
+
+- [我们让 30 种前沿 AI 智能体做医疗行政工作，最好的只完成了 28%](/zh/chi-bench/)
+
 ## 播客访谈
 
 - AI实话实说 第 5 期：[姚巍然：从 Salesforce 出走，做 Cursor for Healthcare](https://podcasts.apple.com/us/podcast/id1866394063?i=1000772446208)
