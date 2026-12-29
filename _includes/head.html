@@ -66,6 +66,22 @@
   </script>
   {% endif %}
 
+  {% if page.layout == "paper" %}
+  <!-- Links each paper to its authors, and to this site's owner -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ScholarlyArticle",
+    "headline": {{ page.title | jsonify }},
+    "url": {{ seo_url | jsonify }},
+    "datePublished": {{ page.date | date: "%Y" | jsonify }},
+    {% if page.pdf %}"sameAs": {{ page.pdf | replace: "arxiv.org/pdf/", "arxiv.org/abs/" | absolute_url | jsonify }},{% endif %}
+    {% if page.venue %}"isPartOf": { "@type": "CreativeWork", "name": {{ page.venue | jsonify }} },{% endif %}
+    "author": [{% for person in page.authors %}{% if person == "Weiran Yao" %}{ "@type": "Person", "@id": "https://weirayao.github.io/#person", "name": "Weiran Yao", "alternateName": "姚巍然", "url": "https://weirayao.github.io/" }{% else %}{ "@type": "Person", "name": {{ person | jsonify }} }{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}]
+  }
+  </script>
+  {% endif %}
+
   <!-- CSS -->
   <link rel="stylesheet" href="{{ site.baseurl }}/styles.css">
   <!-- <link rel="stylesheet" href="styles.css"> -->
