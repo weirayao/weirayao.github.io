@@ -1,6 +1,7 @@
 title: Weiran Yao
 tagline: Co-Founder and CTO at ACTAVA
-url: http://weirayao.github.io
+description: "Weiran Yao (姚巍然) is Co-Founder and CTO of ACTAVA, building the agent cloud for production AI. Creator of Cura 1T, χ-Bench and VerticalExploit. Ph.D., Carnegie Mellon University; previously Salesforce AI Research."
+url: https://weirayao.github.io
 baseurl: ""
 # gems: [jekyll-paginate]
 # paginate: 5
@@ -11,7 +12,7 @@ baseurl: ""
 
 author:
   name: Weiran Yao
-  url: http://weirayao.github.io
+  url: https://weirayao.github.io
   email: weirayao@gmail.com
 
 sass:

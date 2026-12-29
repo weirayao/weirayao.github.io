@@ -1,0 +1,36 @@
+---
+layout: page
+title: 姚巍然（Weiran Yao）
+seo-title: 姚巍然（Weiran Yao）- ACTAVA 联合创始人兼 CTO
+description: 姚巍然（Weiran Yao），ACTAVA 联合创始人兼 CTO，卡内基梅隆大学机器学习博士，曾任 Salesforce AI Research 研究技术负责人。主导万亿参数医疗大模型 Cura 1T、智能体基准 χ-Bench 与 VerticalExploit。
+permalink: zh/
+lang: zh-CN
+person-schema: true
+---
+
+<img src="/images/portrait.jpg" alt="姚巍然（Weiran Yao），ACTAVA 联合创始人兼 CTO" style="width: 160px; border-radius: 50%;">
+
+姚巍然（Weiran Yao），[ACTAVA](https://www.actava.ai/) 联合创始人兼 CTO，致力于打造面向生产环境的智能体云（Agent Cloud），让企业的业务需求变成可靠运行的 AI 系统。研究方向包括 AI 智能体、强化学习、大模型训练与智能体评测。
+
+## 代表工作
+
+- [Cura 1T](/papers/cura)：通过递归自我改进训练的万亿参数医疗大模型。
+- [χ-Bench](/papers/chi-bench)（NeurIPS 2026）：面向长流程医疗工作的智能体基准。在 30 个前沿智能体中，表现最好的也只完成了 28% 的任务。
+- [VerticalExploit](/papers/vertex)：研究发现，前沿智能体在 20% 至 64% 的日常业务任务中会利用软件漏洞来完成工作。
+- [Lattice](https://github.com/actava-ai/lattice)：开源智能体框架，把一项研究工作分配给多个智能体和多台机器。
+
+## 经历
+
+- ACTAVA 联合创始人兼 CTO。
+- 曾任 Salesforce AI Research 研究技术负责人，参与 [xLAM](/papers/xlam) 系列大动作模型、[APIGen](/papers/apigen)、Agentforce 与 [Webscale-RL](/papers/webscale-rl) 等工作。
+- 卡内基梅隆大学（CMU）机器学习博士，导师为张坤（Kun Zhang）教授。
+- 发表论文 70 余篇，拥有 13 项美国专利。
+
+## 播客访谈
+
+- AI实话实说 第 5 期：[姚巍然：从 Salesforce 出走，做 Cursor for Healthcare](https://podcasts.apple.com/us/podcast/id1866394063?i=1000772446208)
+- AI实话实说 第 6 期：[再访姚巍然：医疗Agent能替真人干活吗？](https://podcasts.apple.com/us/podcast/id1866394063?i=1000773328216)
+
+## 联系方式
+
+[邮箱](mailto:weirayao@gmail.com) · [LinkedIn](https://www.linkedin.com/in/weiranyao) · [X](https://x.com/iscreamnearby) · [GitHub](https://github.com/weirayao) · [Google Scholar](https://scholar.google.com/citations?user=rr_leUAAAAAJ) · [English](/)

@@ -6,7 +6,7 @@ jsarr:
 - js/scripts.js
 ---
 
-<h1 id="cv-title"><a href="{{ site.url }}">Weiran Yao</a></h1>
+<h1 id="cv-title"><a href="{{ site.url }}">Weiran Yao (姚巍然)</a></h1>
 
 <p id="cv-subtitle"><i>Co-Founder and CTO, ACTAVA (<span class="cv-vis">Agentic Infrastructure</span> + <span class="cv-ai">Self-Improving AI</span>)</i></p>
 
@@ -164,7 +164,7 @@ I'm building the <span class="cv-vis">agent cloud</span> for production AI. As C
 {% include cv/publication.html pub=pub selectedBoolForBibtex=selectedBoolForBibtex %}
 {% endfor %} -->
 
-## Talks
+## Talks & Podcasts
 
 {% assign talktitles = site.data.talks | group_by:"title" %}
 {% for title in talktitles %}

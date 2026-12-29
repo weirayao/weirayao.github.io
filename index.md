@@ -6,9 +6,10 @@ title: Home
 <div id="intro-wrapper" class="l-text">
 	<div id="intro-title-wrapper">
 		<div id="intro-image-wrapper">
-			<img id="intro-image" src="/images/portrait.jpg"></div>
+			<img id="intro-image" src="/images/portrait.jpg" alt="Weiran Yao (姚巍然), Co-Founder and CTO of ACTAVA"></div>
 		<div id="intro-title-text-wrapper">
 			<h1 id="intro-title">Hi, I'm Weiran Yao</h1>
+			<div id="intro-subtitle" lang="zh-CN">姚巍然</div>
 			<div id="intro-subtitle">I'm Co-Founder and CTO</div>
 			<div id="intro-subtitle">at ACTAVA</div>
 			<div id="intro-title-socials">
@@ -48,6 +49,10 @@ title: Home
 	<div style="height: 1rem"></div>
 	<div>
 		I hold a Ph.D. in Machine Learning from <img class="intro-logo" style="width: 19px; padding-bottom: 5px;" src="/images/cmu.png"> Carnegie Mellon University, where I was advised by <a href="https://www.andrew.cmu.edu/user/kunz1/index.html">Dr. Kun Zhang</a>. I have authored over 70 research papers, hold 13 U.S. patents, and serve on program committees for leading AI conferences, including NeurIPS, ICML, ICLR, and ACL.
+	</div>
+	<div style="height: 1rem"></div>
+	<div>
+		My work has been covered by <a href="https://www.newsweek.com/have-health-cares-ai-ambitions-hit-a-reliability-wall-12235130">Newsweek</a> and <a href="https://www.healthcareitnews.com/news/why-johns-hopkins-benchmarking-ai-agents-deployment">Healthcare IT News</a>. In Chinese, listen to me on the AI实话实说 podcast (<a href="https://podcasts.apple.com/us/podcast/id1866394063?i=1000772446208">episode 5</a>, <a href="https://podcasts.apple.com/us/podcast/id1866394063?i=1000773328216">episode 6</a>) or read my <a href="/zh/" lang="zh-CN">中文简介</a>.
 	</div>
 </div>
 
