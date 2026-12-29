@@ -4,6 +4,8 @@ categories: papers
 permalink: papers/retroformer
 id: retroformer
 title: "Retroformer: Retrospective Large Language Agents with Policy Gradient Optimization"
+seo-title: "Retroformer: Language Agents with Policy Gradients (ICLR 2024) | Weiran Yao 姚巍然"
+description: "Retroformer improves language agents with policy gradient optimization. ICLR 2024 spotlight, first author Weiran Yao (姚巍然)."
 authors: 
   - Weiran Yao
   - Shelby Heinecke

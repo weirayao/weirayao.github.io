@@ -15,7 +15,7 @@
   {% endif %}
   {% assign seo_description = page.description | default: site.description %}
   {% assign seo_url = page.url | replace: "/index.html", "/" | absolute_url %}
-  {% if page.layout == "paper" %}{% assign seo_url = page.id | absolute_url %}{% assign paper_text = page.content | strip_html | normalize_whitespace | strip | truncate: 160 %}{% if paper_text != "" %}{% assign seo_description = paper_text %}{% endif %}{% endif %}
+  {% if page.layout == "paper" %}{% assign seo_url = page.id | absolute_url %}{% unless page.description %}{% assign paper_text = page.content | strip_html | normalize_whitespace | strip | truncate: 160 %}{% if paper_text != "" %}{% assign seo_description = paper_text %}{% endif %}{% endunless %}{% endif %}
 
   <title>{{ seo_title | escape }}</title>
   <meta name="description" content="{{ seo_description | escape }}" />
@@ -23,9 +23,9 @@
   <meta name="robots" content="max-image-preview:large" />
   {% assign portrait_url = '/images/weiran-yao.jpg' | absolute_url %}
   {% assign portrait_alt = page.photo-alt | default: 'Weiran Yao (姚巍然), Co-Founder and CTO of ACTAVA' %}
-  {% if page.title == "Home" or page.person-schema or page.url == "/cv/" or page.article-schema %}
+  {% unless page.url == "/404.html" %}
   <link rel="canonical" href="{{ seo_url | escape }}" />
-  {% endif %}
+  {% endunless %}
   {% if page.layout == "photo" %}
   <link rel="alternate" hreflang="en" href="{{ '/photo/' | absolute_url }}" />
   <link rel="alternate" hreflang="zh-CN" href="{{ '/zh/photo/' | absolute_url }}" />
@@ -100,6 +100,7 @@
         "https://www.linkedin.com/in/weiranyao",
         "https://github.com/weirayao",
         "https://x.com/iscreamnearby",
+        "https://huggingface.co/weirayao",
         "https://scholar.google.com/citations?user=rr_leUAAAAAJ",
         "https://www.fusionfund.com/esn-weiran-yao",
         "https://www.alphaxiv.org/researchers/weiran-yao"

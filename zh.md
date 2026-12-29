@@ -35,8 +35,9 @@ person-schema: true
 
 - [我们让 30 种前沿 AI 智能体做医疗行政工作，最好的只完成了 28%](/zh/chi-bench/)
 
-## 播客访谈
+## 访谈与报道
 
+- Z Potentials：[专访 actAVA 联创：CHI Bench 揭开医疗 Agent 最大短板](https://finance.sina.com.cn/cj/2026-05-29/doc-inhzpspr9523949.shtml)（2026 年 5 月，文中称 Weiran）
 - AI实话实说 第 5 期：[姚巍然：从 Salesforce 出走，做 Cursor for Healthcare](https://podcasts.apple.com/us/podcast/id1866394063?i=1000772446208)
 - AI实话实说 第 6 期：[再访姚巍然：医疗Agent能替真人干活吗？](https://podcasts.apple.com/us/podcast/id1866394063?i=1000773328216)
 

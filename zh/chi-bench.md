@@ -15,7 +15,7 @@ photo-alt: 姚巍然（Weiran Yao），ACTAVA 联合创始人兼首席技术官
   作者：姚巍然
 </a>
 
-我是[姚巍然（Weiran Yao）](/zh/)，ACTAVA 联合创始人兼 CTO，卡内基梅隆大学机器学习博士，之前在 Salesforce AI Research 做大动作模型和智能体。
+我是[姚巍然（Weiran Yao）](/zh/)，ACTAVA 联合创始人兼 CTO，卡内基梅隆大学博士，之前在 Salesforce AI Research 做大动作模型和智能体。
 
 这篇文章介绍我们团队的智能体基准 χ-Bench（NeurIPS 2026），以及它告诉我们的一件事：智能体在演示里表现很好，但离独立完成一项完整的工作还有很远。
 
@@ -51,6 +51,6 @@ photo-alt: 姚巍然（Weiran Yao），ACTAVA 联合创始人兼首席技术官
 
 论文、代码和数据都已公开：
 
-- 论文：[arXiv 2605.16679](https://arxiv.org/abs/2605.16679)
+- 论文：[arXiv 2605.16679](https://arxiv.org/abs/2605.16679)、[NeurIPS 2026 页面](https://neurips.cc/virtual/2026/poster/139361)、[项目介绍](/papers/chi-bench)
 - 代码：[GitHub](https://github.com/actava-ai/chi-bench)
 - 数据：[Hugging Face](https://huggingface.co/datasets/actava/chi-bench)

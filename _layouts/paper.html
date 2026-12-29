@@ -63,6 +63,10 @@ layout: default
 			  <a href="{{ page.blog }}"><div><i class="fas fa-newspaper" aria-hidden="true"></i> Blog</div></a>
 			{% endif %}
 
+			{% if page.zh %}
+			  <a href="{{ page.zh }}" lang="zh-CN" hreflang="zh-CN"><div><i class="fas fa-newspaper" aria-hidden="true"></i> 中文解读</div></a>
+			{% endif %}
+
 			{% if page.documentation %}
 			  <a href="{{ page.documentation }}"><div><i class="fas fa-newspaper" aria-hidden="true"></i> documentation</div></a>
 			{% endif %}	
