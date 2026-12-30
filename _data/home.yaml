@@ -1,18 +1,13 @@
-# Home page. Papers in display order; the rest are listed on /cv/.
-papers:
-  - { id: cura, text: "A trillion-parameter healthcare model that improves itself round by round.", note: "corresponding author" }
-  - { id: chi-bench, name: "χ-Bench: Can AI Agents Automate Healthcare Workflows?", text: "Not yet. The best of 30 agent setups finished 28% of the tasks.", note: "corresponding author" }
-  - { id: vertex, text: "Yes. Every frontier agent we tested did, on 20% to 64% of tasks.", note: "corresponding author" }
-  - { id: dei, name: "Diversity Empowers Intelligence", text: "A committee of coding agents beats any one of them. 55% on SWE-Bench Lite.", note: "co-first author" }
-  - { id: retroformer, name: "Retroformer", text: "Language agents that learn from their mistakes with policy gradients.", note: "Spotlight, first author" }
-  - { id: apigenmt, name: "APIGen-MT and xLAM-2", text: "Simulated conversations that teach models to use tools over many turns.", note: "corresponding author" }
-  - { id: edr, name: "Enterprise Deep Research", text: "A planning agent that directs four search agents, and that you can steer.", note: "corresponding author" }
-  - { id: xlam, name: "xLAM: Large Action Models", text: "Open models for function calling. First on the Berkeley leaderboard in September 2024.", note: "core contributor" }
-  - { id: plot, name: "PLOT: Prompt Learning with Optimal Transport", text: "Several prompts per class, matched to parts of an image.", note: "Spotlight, second author" }
-  - { id: leap, text: "Recovering hidden causes from time series.", note: "co-first author" }
-news:
-  - { date: "2026.12", text: 'New paper, <a href="/papers/vertex">VerticalExploit</a>.' }
-  - { date: "2026.12", text: 'Ant Group used χ-Bench to evaluate <a href="https://huggingface.co/inclusionAI/LingSante-3.1-flash">LingSante-3.1-flash</a>.' }
-  - { date: "2026.07", text: 'Released <a href="https://www.actava.ai/cura">Cura 1T</a>.' }
-  - { date: "2026.05", text: 'Released <a href="https://www.actava.ai/benchmarks/chi-bench">χ-Bench</a>, now at NeurIPS 2026.' }
-  - { date: "2026.01", text: 'Left Salesforce and co-founded <a href="https://www.actava.ai/">ACTAVA</a>.' }
+# Home page papers, in display order. Everything else is on /cv/.
+- { id: cura, name: "Cura 1T" }
+- { id: vertex, name: "VerticalExploit: Will Agents Exploit to Finish the Job?" }
+- { id: chi-bench, name: "χ-Bench: Can AI Agents Automate Healthcare Workflows?" }
+- { id: webscale-rl, name: "Webscale-RL" }
+- { id: edr, name: "Enterprise Deep Research" }
+- { id: apigenmt, name: "APIGen-MT and xLAM-2" }
+- { id: dei, name: "Diversity Empowers Intelligence" }
+- { id: xlam, name: "xLAM: Large Action Models" }
+- { id: retroformer, name: "Retroformer" }
+- { id: plot, name: "PLOT: Prompt Learning with Optimal Transport" }
+- { id: tdrl, name: "Temporally Disentangled Representation Learning" }
+- { id: leap, name: "Learning Temporally Causal Latent Processes" }

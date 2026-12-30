@@ -1,5 +1,0 @@
-<div class="entry">
-  <h3><a href="{{ pub.url }}">{{ entry.name | default: pub.title }}</a></h3>
-  <p>{{ entry.text }}</p>
-  <p class="meta">{{ pub.venue-shorthand }} {{ pub.year }}, {{ entry.note }}{% if pub.blog %}<a href="{{ pub.blog }}">website</a>{% endif %}{% if pub.code %}<a href="{{ pub.code }}">{% if pub.code contains 'huggingface.co' %}model{% else %}code{% endif %}</a>{% endif %}{% if pub.data %}<a href="{{ pub.data }}">data</a>{% endif %}<a href="{{ pub.pdf }}">paper</a></p>
-</div>
