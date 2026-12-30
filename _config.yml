@@ -1,7 +1,7 @@
 title: Weiran Yao
 tagline: Co-Founder and CTO at ACTAVA
 description: "Weiran Yao (姚巍然), co-founder and CTO of ACTAVA. I work on AI for Science with Lattice, an open-source agent harness, and led development of Cura 1T for healthcare."
-url: https://weirayao.github.io
+url: https://weiran.ai
 baseurl: ""
 # gems: [jekyll-paginate]
 # paginate: 5
@@ -12,7 +12,7 @@ baseurl: ""
 
 author:
   name: Weiran Yao
-  url: https://weirayao.github.io
+  url: https://weiran.ai
   email: weirayao@gmail.com
   rednote: https://r.rednote.com/m/8gHdHmeCaCV
 
