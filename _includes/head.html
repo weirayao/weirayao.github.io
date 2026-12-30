@@ -142,9 +142,9 @@
 
   <!-- CSS -->
   {% if page.layout == "photo" %}
-  <link rel="stylesheet" href="{{ '/photo.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/photo.css' | relative_url }}?v={{ site.time | date: '%s' }}">
   {% else %}
-  <link rel="stylesheet" href="{{ site.baseurl }}/styles.css">
+  <link rel="stylesheet" href="{{ site.baseurl }}/styles.css?v={{ site.time | date: "%s" }}">
   {% endif %}
 
   <!-- Icons -->
