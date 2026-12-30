@@ -1,7 +1,6 @@
 - institution: ACTAVA
   location: "Pleasanton, CA"
   position: Co-Founder and CTO
-  group: "AI"
   year: "Jan 2026 — Present"
   description: "Co-founded ACTAVA, the agent cloud for production AI, pioneering Operational Superintelligence. I lead agentic infrastructure that transforms business intent into production AI systems: the Agent Cloud for running thousands of agents with built-in assurance, Model Factory for turning production work into specialized models customers own, and the open-source Lattice agent harness. I also lead Cura 1T, our one-trillion-parameter healthcare model trained through recursive self-improvement, and the χ-Bench and VerticalExploit benchmarks."
   institution-url: https://www.actava.ai/

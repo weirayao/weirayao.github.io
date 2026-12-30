@@ -1,18 +1,10 @@
-<footer>
-	<div id="footer-left">
-		<a href="mailto:weirayao@gmail.com"><i class="fa-lg fa fa-envelope footer-icon" aria-hidden="true"></i></a>
-		<a href="http://www.twitter.com/iscreamnearby"><i class="fa-lg fab fa-twitter footer-icon" aria-hidden="true"></i></a>
-		<a href="https://github.com/weirayao"><i class="fa-lg fab fa-github footer-icon" aria-hidden="true"></i></a>
-		<a href="http://www.linkedin.com/in/weiranyao"><i class="fa-lg fab fa-linkedin-in footer-icon" aria-hidden="true"></i></a>
-		<a href="https://scholar.google.com/citations?user=rr_leUAAAAAJ&view_op=list_works&sortby=pubdate&hl=en"><i class="fa-lg fa fa-graduation-cap footer-icon" aria-hidden="true"></i></a>
-		<br>
-		<br>
-		&copy; <time datetime="{{ site.time | date: "%B %-d, %Y" }}">{{ site.time | date: '%Y' }}</time> Weiran Yao
-	</div>
-	<div id="footer-right">
-		For inquiries, I can be reached at: 
-		<br>
-		weirayao@gmail.com
-
-	</div>
+<footer class="site-footer">
+  <a class="footer-mail" href="mailto:weirayao@gmail.com">weirayao@gmail.com</a>
+  <nav aria-label="{% if page.lang == 'zh-CN' %}个人主页{% else %}Profiles{% endif %}">
+    <a href="https://scholar.google.com/citations?user=rr_leUAAAAAJ">Google Scholar</a>
+    <a href="https://github.com/weirayao">GitHub</a>
+    <a href="https://huggingface.co/weirayao">Hugging Face</a>
+    <a href="https://www.linkedin.com/in/weiranyao">LinkedIn</a>
+    <a href="https://x.com/iscreamnearby">X</a>
+  </nav>
 </footer>

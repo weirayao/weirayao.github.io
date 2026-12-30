@@ -13,7 +13,7 @@
 	{% endif %}
 </div>
 
-<div class="cv-description">{{ article.description }}{% if article.award %}, <span class="cv-award"><i class="fas fa-star" aria-hidden="true"></i> {{ article.award }}</span>{% endif %}</div>
+<div class="cv-description">{{ article.description }}{% if article.award %}, <span class="cv-award">{{ article.award }}</span>{% endif %}</div>
 
 {% if article.parametric-issue %}
 <div>

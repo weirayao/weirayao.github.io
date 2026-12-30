@@ -13,7 +13,7 @@ Research publications for AI Agent, RL, Causality and Interpretability.
 
 <div class="project-spacer-small"></div>
 
-<div class="l-page project-grid">
+<div class="project-list">
     {% for project in site.categories.papers %}
     {% include project.html project=project %}
     {% endfor %}
@@ -27,14 +27,14 @@ Innovative AI systems and products I've developed and deployed at scale.
 
 <div class="project-spacer-small"></div>
 
-<div class="l-page project-grid">
+<div class="project-list">
     {% assign sortedArticles = site.data.articles | where: "featured", true %}
     {% assign ia = site.categories.papers | where:"permalink", "papers/interactive-articles" %}
 
     {% for feature in sortedArticles %}
-        {% include feature.html feature=feature %}
+        {% include project.html project=feature %}
     {% endfor %}
 
     {% assign feature = ia[0] %}
-    {% include feature.html feature=feature %}
+    {% include project.html project=feature %}
 </div>

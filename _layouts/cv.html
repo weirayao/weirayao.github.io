@@ -2,9 +2,11 @@
 <html lang="{{ page.lang | default: site.lang | default: "en-US" }}">
   {% include head.html %}
   <body>
+    {% include header.html %}
     <main id="cv">
       {{ content }}
     </main>
+    {% include footer.html %}
     {% if page.jsarr %}
       {% for js in page.jsarr %}
         <script>

@@ -1,13 +1,8 @@
-<header id="masthead">
-	<div class="site-name">
-		<a href="{{ site.baseurl }}/" title="Home">{{ site.title }}</a>
-	</div>
-	<nav>
-		<a href="{{ site.url }}/cv"><div><i class="fa fa-portrait icon icon-right-space"></i>CV</div></a>
-		<a href="{{ site.url }}/projects"><div><i class="fa fa-shapes icon icon-right-space"></i>Projects</div></a>
-		<a href="{{ site.url }}/everything-else"><div><i class="fa fa-list-ul icon icon-right-space"></i>Everything Else</div></a>
-		<!-- <a href="{{ site.baseurl }}/cv">CV</a>
-		<a href="{{ site.baseurl }}/projects">Projects</a>
-		<a href="{{ site.baseurl }}/everything-else">Everything Else</a> -->
-	</nav>
+{% assign zh = false %}{% if page.lang == 'zh-CN' %}{% assign zh = true %}{% endif %}<header class="masthead">
+  <a class="home-link" href="{% if zh %}/zh/{% else %}/{% endif %}">Weiran Yao <span lang="zh-CN">姚巍然</span></a>
+  <nav aria-label="{% if zh %}主导航{% else %}Main{% endif %}">
+    <a href="/resume.pdf">{% if zh %}简历{% else %}Resume{% endif %}</a>
+    <a href="/cv/"{% if page.url == '/cv/' %} aria-current="page"{% endif %}>{% if zh %}完整履历{% else %}CV{% endif %}</a>
+    {% if zh %}<a href="/" hreflang="en" lang="en">English</a>{% else %}<a href="/zh/" hreflang="zh-CN" lang="zh-CN">中文</a>{% endif %}
+  </nav>
 </header>

@@ -24,7 +24,7 @@ venue-shorthand: ICLR
 year: 2026
 url: /papers/webscale-rl
 pdf: https://arxiv.org/pdf/2510.06499
-code: https://huggingface.co/datasets/Salesforce/Webscale-RL
+code: https://github.com/SalesforceAIResearch/PretrainRL-pipeline
 featured: false
 selected: true
 type: conference
