@@ -13,7 +13,7 @@
   position: Research Scientist Manager, Post-Training
   group: "AI Research"
   year: "Nov 2024 — Dec 2025"
-  description: "Led the post-training team at Salesforce AI Research, driving cross-functional initiatives for agentic AI and multi-agent orchestration. Shipped the xLAM family of function-calling models and the synthetic data pipelines behind APIGen, APIGen-MT, and AgentOhana, and scaled RL data to pretraining levels with Webscale-RL."
+  description: "Worked on multi-agent orchestration and led the post-training team at Salesforce AI Research. On multi-agent systems, senior author of Enterprise Deep Research, in which a planning agent directs four specialized search agents. On large models, shipped the xLAM family of function-calling models and the synthetic data pipelines behind APIGen, APIGen-MT, and AgentOhana, and scaled RL data to pretraining levels with Webscale-RL."
   institution-url: https://www.salesforceairesearch.com/
   group-url: https://www.salesforceairesearch.com/
   type: industry
@@ -23,7 +23,7 @@
   position: Senior Research Scientist
   group: "AI Research"
   year: "Aug 2024 — Nov 2024"
-  description: "Developed Multi-Agent AI systems including CodeGenie Agent, SlackAgents, Ensemble Agents, and CRM WebAgent."
+  description: "Developed multi-agent AI systems including SlackAgents, CodeGenie Agent, CRM WebAgent, and DEI, a committee of software engineering agents that reached 55% on SWE-Bench Lite."
   institution-url: https://www.salesforceairesearch.com/
   group-url: https://www.salesforceairesearch.com/
   type: industry
@@ -33,7 +33,7 @@
   position: Research Scientist
   group: "AI Research"
   year: "Jan 2023 — Aug 2024"
-  description: "Developed post-training of Retroformer, a general critic model for agent self-reflection. For engineering products, I developed automatic root cause analysis algorithms, or SRE/AIOps agent."
+  description: "Worked on multi-agent frameworks and orchestration with AgentLite and BOLAA, and developed post-training of Retroformer, a general critic model for agent self-reflection. For engineering products, I developed automatic root cause analysis algorithms, or SRE/AIOps agent."
   institution-url: https://www.salesforceairesearch.com/
   group-url: https://www.salesforceairesearch.com/
   type: industry

@@ -27,7 +27,7 @@ person-schema: true
 ## 经历
 
 - ACTAVA 联合创始人兼 CTO。
-- 曾任 Salesforce AI Research 研究科学家经理，参与 [xLAM](/papers/xlam) 系列大动作模型、[APIGen](/papers/apigen)、Agentforce 与 [Webscale-RL](/papers/webscale-rl) 等工作。
+- 曾任 Salesforce AI Research 研究科学家经理，从事多智能体系统与大模型研究，参与 [DEI](/papers/dei)、[Enterprise Deep Research](/papers/edr)、Agentforce、[xLAM](/papers/xlam) 系列大动作模型、[APIGen](/papers/apigen) 与 [Webscale-RL](/papers/webscale-rl) 等工作。
 - 卡内基梅隆大学（CMU）机器学习博士，导师为张坤（Kun Zhang）教授。
 - 论文发表于 NeurIPS、ICML、ICLR 等会议，被引用 3400 余次；拥有 13 项美国专利及专利申请。
 

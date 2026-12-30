@@ -47,7 +47,7 @@ title: Home
 	</div>
 	<div style="height: 1rem"></div>
 	<div>
-		Previously I was a Research Scientist Manager at <img class="intro-logo" style="width: 19px; padding-bottom: 5px;" src="/images/salesforce.svg"> Salesforce AI Research, contributing to large-scale <span class="cv-ai">model pre-training</span>, <span class="cv-ai">reinforcement learning</span>, <span class="cv-ai">data infrastructure</span>, and <span class="cv-vis">multi-agent systems</span>. My work there includes the <a href="/papers/xlam"><span class="cv-ai">xLAM</span></a> family of large action models, <a href="/papers/apigen"><span class="cv-ai">APIGen</span></a>, <span class="cv-vis">Agentforce</span>, and <a href="/papers/webscale-rl"><span class="cv-ai">Webscale-RL</span></a>.
+		Previously I was a Research Scientist Manager at <img class="intro-logo" style="width: 19px; padding-bottom: 5px;" src="/images/salesforce.svg"> Salesforce AI Research, working on <span class="cv-vis">multi-agent systems</span> and on <span class="cv-ai">large model</span> post-training, <span class="cv-ai">reinforcement learning</span>, and <span class="cv-ai">data infrastructure</span>. My work there includes <a href="/papers/dei"><span class="cv-vis">DEI</span></a>, <a href="/papers/edr"><span class="cv-vis">Enterprise Deep Research</span></a>, <span class="cv-vis">Agentforce</span>, the <a href="/papers/xlam"><span class="cv-ai">xLAM</span></a> family of large action models, <a href="/papers/apigen"><span class="cv-ai">APIGen</span></a>, and <a href="/papers/webscale-rl"><span class="cv-ai">Webscale-RL</span></a>.
 	</div>
 	<div style="height: 1rem"></div>
 	<div>
