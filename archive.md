@@ -4,7 +4,7 @@ title: Archive
 permalink: archive/
 ---
 
-The one-stop shop, including all posts from the Blog and Projects.
+Research papers and engineering projects by year.
 
 <div>
 {% assign postsByYear = site.posts | group_by_exp:"post", "post.date | date: '%Y'" %}
@@ -12,7 +12,7 @@ The one-stop shop, including all posts from the Blog and Projects.
   <h2>{{ year.name }}</h2>
     <ul>
       {% for post in year.items %}
-        <li><a href="{{ post.url }}">{{ post.title }}</a> <small style="color: #c0c0c0">{{ post.categories }}</small></li>
+        <li><a href="{{ post.redirect_to | default: post.url | escape }}">{{ post.title }}</a></li>
       {% endfor %}
     </ul>
 {% endfor %}

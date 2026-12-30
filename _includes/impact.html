@@ -1,0 +1,44 @@
+{%- assign stat = site.data.impact[include.id] -%}
+{%- if stat.press -%}
+  {%- assign article = site.data.press | where: 'publisher', stat.press | first -%}
+  <a class="impact" href="{{ article.link }}">({{ article.publisher }})</a>
+{%- elsif stat.downloads or stat.stars or stat.citations -%}
+  {%- if page.lang == 'zh-CN' -%}
+    {%- assign date = site.data.impact.as_of | date: '%Y年%-m月' -%}
+  {%- else -%}
+    {%- assign date = site.data.impact.as_of | date: '%b %Y' -%}
+  {%- endif -%}
+  {%- assign target = stat.url | default: '/resume.pdf' -%}
+  {%- assign icon = nil -%}
+  {%- assign digits = stat.downloads | default: stat.stars | append: '' | split: '' | reverse -%}
+  {%- capture grouped -%}
+    {%- for digit in digits -%}
+      {%- assign group = forloop.index0 | modulo: 3 -%}
+      {% unless forloop.first %}{% if group == 0 %},{% endif %}{% endunless %}{{ digit }}
+    {%- endfor -%}
+  {%- endcapture -%}
+  {%- assign exact = grouped | split: '' | reverse | join: '' -%}
+  {%- if stat.downloads -%}
+    {%- assign icon = 'download' -%}
+    {%- capture number -%}
+      {%- if stat.downloads >= 1000000 -%}{{ stat.downloads | divided_by: 100000 | divided_by: 10.0 }}M+
+      {%- else -%}{{ stat.downloads | divided_by: 1000 }}K+{%- endif -%}
+    {%- endcapture -%}
+    {%- capture detail -%}
+      {%- if page.lang == 'zh-CN' -%}
+        {{ stat.name }}{% if stat.models %} 的 {{ stat.models }} 个模型仓库{% else %} 数据集{% endif %}在 Hugging Face 上累计下载 {{ exact }} 次
+      {%- else -%}
+        {{ stat.name }} · {{ exact }} lifetime {% if stat.models %}downloads across {{ stat.models }} Salesforce model repositories{% else %}dataset downloads{% endif %} on Hugging Face
+      {%- endif -%}
+    {%- endcapture -%}
+  {%- elsif stat.stars -%}
+    {%- assign icon = 'star' -%}
+    {%- capture number -%}{% if stat.stars >= 1000 %}{{ stat.stars | divided_by: 100 | divided_by: 10.0 }}K+{% else %}{{ stat.stars }}{% endif %}{%- endcapture -%}
+    {%- capture detail -%}{{ stat.name }} · {{ exact }} GitHub stars{%- endcapture -%}
+  {%- elsif stat.citations -%}
+    {%- capture number -%}{{ stat.citations }} {% if page.lang == 'zh-CN' %}次引用{% else %}citations{% endif %}{%- endcapture -%}
+    {%- capture detail -%}{{ stat.name }} · {{ number }} · Google Scholar{% if page.lang == 'zh-CN' %}（简历 PDF）{% else %} (résumé PDF){% endif %}{%- endcapture -%}
+  {%- endif -%}
+  {%- capture metric_label -%}{{ detail }} · {{ date }}{%- endcapture -%}
+  <a class="impact" href="{{ target | escape }}" title="{{ metric_label | escape }}" aria-label="{% if icon and number contains '+' %}{{ number }} · {% endif %}{{ metric_label | escape }}">{% if icon %}{% include icon.html name=icon %}{% endif %}{{ number }}</a>
+{%- endif -%}

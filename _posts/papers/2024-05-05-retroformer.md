@@ -1,5 +1,4 @@
 ---
-layout: paper
 categories: papers
 permalink: papers/retroformer
 id: retroformer
@@ -26,7 +25,7 @@ venue: International Conference on Learning Representations
 venue-shorthand: ICLR
 location: Vienna, Austria
 year: 2024
-url: /papers/retroformer
+redirect_to: https://arxiv.org/abs/2308.02151
 award: Spotlight Presentation, Top 5% Paper
 pdf: https://arxiv.org/pdf/2308.02151
 talk: https://iclr.cc/virtual/2024/poster/18908

@@ -1,5 +1,4 @@
 ---
-layout: paper
 categories: papers
 permalink: papers/webscale-rl
 id: webscale-rl
@@ -22,7 +21,8 @@ corresponding-author:
 venue: International Conference on Learning Representations
 venue-shorthand: ICLR
 year: 2026
-url: /papers/webscale-rl
+redirect_to: https://arxiv.org/abs/2510.06499
+blog: https://www.salesforce.com/blog/salesforce-iclr-2026/#h-webscale-rl-automated-data-pipeline-for-scaling-rl-data-to-pretraining-levels-paper
 pdf: https://arxiv.org/pdf/2510.06499
 code: https://github.com/SalesforceAIResearch/PretrainRL-pipeline
 featured: false

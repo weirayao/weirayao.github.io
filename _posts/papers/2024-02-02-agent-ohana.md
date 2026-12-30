@@ -1,5 +1,4 @@
 ---
-layout: paper
 categories: papers
 permalink: papers/agent-ohana
 id: agent-ohana
@@ -24,7 +23,7 @@ authors:
 venue: arXiv:2402.15506
 venue-shorthand: arXiv
 year: 2024
-url: /papers/agent-ohana
+redirect_to: https://arxiv.org/abs/2402.15506
 pdf: https://arxiv.org/pdf/2402.15506
 code: https://huggingface.co/Salesforce/xLAM-v0.1-r
 featured: false

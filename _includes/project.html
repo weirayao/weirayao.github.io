@@ -1,6 +1,7 @@
 <div class="project">
-  <h3><a href="{{ project.url }}">{{ project.feature-title | default: project.title }}</a></h3>
-  {% if project.feature-description %}<p>{{ project.feature-description }}</p>{% endif %}
-  <p class="quiet">{% if project.venue-shorthand %}{{ project.venue-shorthand }} {% endif %}{{ project.year }}</p>
-  {% include links.html item=project %}
+  <h3><a href="{{ include.project.redirect_to | default: include.project.url | escape }}">{{ include.project.title | escape }}</a></h3>
+  {% unless include.project.redirect_to %}<p>{{ include.project.description | escape }}</p>{% endunless %}
+  {% assign metric = site.data.impact[include.project.slug] %}
+  <p class="quiet">{% if include.project.venue-shorthand %}{{ include.project.venue-shorthand }} {% endif %}{{ include.project.year }}{% if metric %} · {% include impact.html id=include.project.slug %}{% if metric.code %} {% include impact.html id=metric.code %}{% endif %}{% endif %}</p>
+  {% include links.html item=include.project %}
 </div>

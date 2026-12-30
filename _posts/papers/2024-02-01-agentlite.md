@@ -1,5 +1,4 @@
 ---
-layout: paper
 categories: papers
 permalink: papers/agentlite
 id: xlam
@@ -24,7 +23,7 @@ equal-contribution:
 venue: arXiv:2402.15538
 venue-shorthand: arXiv
 year: 2024
-url: /papers/agentlite
+redirect_to: https://arxiv.org/abs/2402.15538
 pdf: https://arxiv.org/pdf/2402.15538
 award: Dreamforce 2024
 highlight: Databrick + AI Summit

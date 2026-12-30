@@ -1,5 +1,5 @@
 ---
-layout: post
+redirect_to: https://aclanthology.org/2025.emnlp-demos.76/
 title: Scalable Collaboration of Multiple AI Agents in Workspaces
 categories: blog
 permalink: blog/slack-agents

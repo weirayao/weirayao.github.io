@@ -1,31 +1,65 @@
-# Home page canvas. id = file name in _posts/papers and images/thumbs.
 news:
-  - { date: "2026.12", text: 'New paper, <a href="/papers/vertex">VerticalExploit</a>.' }
-  - { date: "2026.12", text: 'Ant Group used χ-Bench to evaluate <a href="https://huggingface.co/inclusionAI/LingSante-3.1-flash">LingSante-3.1-flash</a>.' }
-  - { date: "2026.07", text: 'Released <a href="https://www.actava.ai/cura">Cura 1T</a>.' }
-  - { date: "2026.07", text: 'In <a href="https://www.newsweek.com/have-health-cares-ai-ambitions-hit-a-reliability-wall-12235130">Newsweek</a> and <a href="https://www.healthcareitnews.com/news/why-johns-hopkins-benchmarking-ai-agents-deployment">Healthcare IT News</a>.' }
-  - { date: "2026.05", text: 'Released <a href="https://www.actava.ai/benchmarks/chi-bench">χ-Bench</a>, now at NeurIPS 2026.' }
-  - { date: "2026.01", text: 'Left Salesforce and co-founded <a href="https://www.actava.ai/">ACTAVA</a>.' }
-boards:
-  - name: ACTAVA
-    key: actava
-    items:
-      - { name: "ACTAVA: The Agent Cloud for Production AI", url: "https://www.actava.ai/", image: "/images/featured/actava.svg", note: "2026 – now" }
-      - { id: cura, name: "Cura 1T" }
-      - { id: chi-bench, name: "χ-Bench: Can AI Agents Automate Healthcare Workflows?" }
-      - { id: vertex, name: "VerticalExploit: Will Agents Exploit to Finish the Job?" }
-  - name: Salesforce AI Research
-    key: salesforce
-    items:
-      - { id: dei, name: "Diversity Empowers Intelligence" }
-      - { id: edr, name: "Enterprise Deep Research" }
-      - { id: retroformer, name: "Retroformer" }
-      - { id: apigenmt, name: "APIGen-MT and xLAM-2" }
-      - { id: xlam, name: "xLAM: Large Action Models" }
-      - { id: webscale-rl, name: "Webscale-RL" }
-  - name: Carnegie Mellon
-    key: cmu
-    items:
-      - { id: plot, name: "PLOT: Prompt Learning with Optimal Transport" }
-      - { id: tdrl, name: "Temporally Disentangled Representation Learning" }
-      - { id: leap, name: "Learning Temporally Causal Latent Processes" }
+  - date: "2026-12"
+    text: 'With <a href="https://github.com/actava-ai/lattice">Lattice</a>, 60 agents raised Qwen3-1.7B’s math score by <a href="https://www.actava.ai/news/research-search-brings-superintelligence">3.7&nbsp;points</a>.'
+  - date: "2026-12"
+    text: 'We published <a href="https://www.actava.ai/research/vertex">VerticalExploit</a>.'
+  - date: "2026-12"
+    text: 'Ant Group used χ-Bench to evaluate <a href="https://huggingface.co/inclusionAI/LingSante-3.1-flash">LingSante-3.1-flash</a>.'
+  - date: "2026-07"
+    text: 'We released <a href="https://www.actava.ai/cura">Cura 1T</a>. Read about our evaluation work in <a href="https://www.healthcareitnews.com/news/why-johns-hopkins-benchmarking-ai-agents-deployment">Healthcare IT News</a>.'
+  - date: "2026-05"
+    text: 'We released <a href="https://www.actava.ai/benchmarks/chi-bench">χ-Bench</a>, now at NeurIPS 2026.'
+  - date: "2026-01"
+    text: 'I left Salesforce and co-founded <a href="https://www.actava.ai/">ACTAVA</a>.'
+
+# Each id matches the filename after the date in _posts/papers.
+papers:
+  # ACTAVA
+  - id: cura
+    name: Cura 1T
+    summary: A trillion-parameter healthcare model that learns from its own mistakes, with people reviewing each round of training.
+  - id: chi-bench
+    name: χ-Bench
+    summary: We tried 30 combinations of agents and models on tasks such as preparing a prior authorization request. The best completed 28% of the tasks.
+  - id: vertex
+    name: VerticalExploit
+    summary: When a software bug offers a shortcut, will an agent take it? We tested agents on 157 everyday business tasks and looked at what they told their users.
+  # Salesforce AI Research
+  - id: dei
+    result: 55% of SWE-bench Lite issues resolved
+    name: Diversity Empowers Intelligence
+    summary: A committee of software engineering agents compares different solutions to a coding problem and picks a patch.
+  - id: edr
+    name: Enterprise Deep Research
+    summary: A planning agent coordinates four specialized search agents, checks what they found and decides what to investigate next.
+  - id: retroformer
+    result: Spotlight
+    impact: retroformer
+    name: Retroformer
+    summary: A model looks back at an agent’s failed attempts and learns to suggest a better plan for its next try.
+  - id: apigenmt
+    result: xLAM-2 70B scored 78.2% on BFCL v3
+    impact: apigenmt
+    name: APIGen-MT
+    summary: Simulated conversations between people and agents generate training examples for multi-turn tool use in xLAM-2.
+  - id: xlam
+    name: xLAM
+    summary: A family of large action models that translate a user’s request into calls to software tools.
+  - id: webscale-rl
+    result: 1.2M training examples
+    name: Webscale-RL
+    summary: A way to turn pretraining documents into questions and verifiable answers for reinforcement learning.
+  # Carnegie Mellon University
+  - id: plot
+    result: Spotlight
+    impact: plot
+    name: PLOT
+    summary: We use optimal transport to match text prompts to regions of an image, helping a vision-language model recognize objects.
+  - id: tdrl
+    impact: tdrl
+    name: TDRL
+    summary: A method for recovering hidden causes from time series when the relationships between variables change over time.
+  - id: leap
+    impact: leap
+    name: LEAP
+    summary: How can a model watching a video learn which hidden factors cause others to change? LEAP uses the timing of those changes to find out.

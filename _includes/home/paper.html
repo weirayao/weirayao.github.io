@@ -1,0 +1,26 @@
+<article class="paper" id="{{ item.id }}">
+  <h3><a href="{{ pub.redirect_to | escape }}">{{ pub.title | escape }}</a></h3>
+  <div class="authors">
+    {% for person in pub.authors %}
+      <span class="author">{% if person == "Weiran Yao" %}<strong>{{ person }}</strong>{% else %}{{ person | escape }}{% endif %}{% unless forloop.last %},{% endunless %}</span>
+    {% endfor %}
+  </div>
+  <div class="sources">
+    <span class="venue">
+      <em>{{ pub.venue-shorthand }} {{ pub.year }}</em>
+      {%- if item.result %} · <span class="result">{{ item.result }}</span>{% endif -%}
+      {%- if item.impact %} · {% include impact.html id=item.impact %}{% endif -%}
+    </span>
+    <a href="{{ pub.pdf | escape }}" aria-label="pdf for {{ item.name }}">pdf</a>
+    {% if pub.code %}{% if pub.code contains 'huggingface.co' %}{% assign resource = 'model' %}{% else %}{% assign resource = 'code' %}{% endif %}
+    <a href="{{ pub.code | escape }}" aria-label="{{ resource }} for {{ item.name }}">{{ resource }}</a>{% endif %}
+    {% if pub.blog %}<a href="{{ pub.blog | escape }}" aria-label="blog post about {{ item.name }}">blog</a>{% endif %}
+    <a class="show" href="{{ pub.figure }}">figure</a>
+  </div>
+  <div id="{{ item.id }}-illustration">
+    <figure hidden>
+      <a href="{{ pub.figure }}" aria-label="Full-size figure for {{ item.name }}"><img src="{{ pub.figure }}" alt="{{ pub.caption | default: item.name | escape }}" loading="lazy"></a>
+      <figcaption>{{ item.summary }}</figcaption>
+    </figure>
+  </div>
+</article>

@@ -2,7 +2,8 @@
   location: "Pleasanton, CA"
   position: Co-Founder and CTO
   year: "Jan 2026 — Present"
-  description: "Co-founded ACTAVA, the agent cloud for production AI, pioneering Operational Superintelligence. I lead agentic infrastructure that transforms business intent into production AI systems: the Agent Cloud for running thousands of agents with built-in assurance, Model Factory for turning production work into specialized models customers own, and the open-source Lattice agent harness. I also lead Cura 1T, our one-trillion-parameter healthcare model trained through recursive self-improvement, and the χ-Bench and VerticalExploit benchmarks."
+  highlights: [lattice, cura, chi-bench, vertex]
+  description: "I lead the team behind Lattice, an open-source agent harness for scientific discovery. It lets 1,000+ agents explore different solutions to the same problem in parallel. We also build Agent Cloud for running agents and Model Factory for training models on customer workflows. I led the development of Cura 1T, a trillion-parameter healthcare model, and two benchmarks for testing agents, χ-Bench and VerticalExploit."
   institution-url: https://www.actava.ai/
   group-url: https://www.actava.ai/
   type: industry
@@ -12,7 +13,8 @@
   position: Research Scientist Manager, Post-Training
   group: "AI Research"
   year: "Nov 2024 — Dec 2025"
-  description: "Worked on multi-agent orchestration and led the post-training team at Salesforce AI Research. On multi-agent systems, senior author of Enterprise Deep Research, in which a planning agent directs four specialized search agents. On large models, shipped the xLAM family of function-calling models and the synthetic data pipelines behind APIGen, APIGen-MT, and AgentOhana, and scaled RL data to pretraining levels with Webscale-RL."
+  highlights: [xlam, apigen, apigenmt, edr]
+  description: "I led the post-training team. We released xLAM and developed APIGen, APIGen-MT, AgentOhana and Webscale-RL to generate training data. I was also a senior author of Enterprise Deep Research, where a planning agent coordinates four search agents."
   institution-url: https://www.salesforceairesearch.com/
   group-url: https://www.salesforceairesearch.com/
   type: industry
@@ -22,7 +24,7 @@
   position: Senior Research Scientist
   group: "AI Research"
   year: "Aug 2024 — Nov 2024"
-  description: "Developed multi-agent AI systems including SlackAgents, CodeGenie Agent, CRM WebAgent, and DEI, a committee of software engineering agents that reached 55% on SWE-Bench Lite."
+  description: "I worked on SlackAgents, CodeGenie Agent, CRM WebAgent and DEI. In DEI, a group of coding agents compared proposed patches and resolved 55% of issues on SWE-bench Lite."
   institution-url: https://www.salesforceairesearch.com/
   group-url: https://www.salesforceairesearch.com/
   type: industry
@@ -32,7 +34,8 @@
   position: Research Scientist
   group: "AI Research"
   year: "Jan 2023 — Aug 2024"
-  description: "Worked on multi-agent frameworks and orchestration with AgentLite and BOLAA, and developed post-training of Retroformer, a general critic model for agent self-reflection. For engineering products, I developed automatic root cause analysis algorithms, or SRE/AIOps agent."
+  highlights: [agentlite]
+  description: "I worked on AgentLite and BOLAA and trained Retroformer to help agents learn from failed attempts. I also developed algorithms to trace the causes of cloud incidents."
   institution-url: https://www.salesforceairesearch.com/
   group-url: https://www.salesforceairesearch.com/
   type: industry

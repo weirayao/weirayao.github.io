@@ -1,5 +1,5 @@
 ---
-layout: page
+redirect_to: https://www.actava.ai/benchmarks/chi-bench
 title: 我们让 30 种前沿 AI 智能体做医疗行政工作，最好的只完成了 28%
 seo-title: 姚巍然：30 种 AI 智能体做医疗行政工作，最好的只完成 28%（χ-Bench）
 description: 姚巍然（Weiran Yao）介绍 χ-Bench（NeurIPS 2026）：30 种智能体与模型组合做医疗行政工作，最好的完成了 28.0% 的任务，同一任务三次都成功的比例没有一个超过 20%。

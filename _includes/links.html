@@ -1,5 +1,5 @@
 {% assign it = include.item %}<div class="links">
-{% if it.blog %}<a href="{{ it.blog }}">Blog</a>{% endif %}
+{% if it.blog %}<a href="{{ it.blog | escape }}">{% if it.blog contains 'huggingface.co' %}Hugging Face{% elsif it.blog contains 'icml.cc' %}Workshop{% elsif it.blog == 'https://www.actava.ai/news' %}News{% else %}Blog{% endif %}</a>{% endif %}
 {% if it.code %}<a href="{{ it.code }}">{% if it.code contains 'huggingface.co' %}Hugging Face{% elsif it.code contains 'github.com' %}GitHub{% else %}Code{% endif %}</a>{% endif %}
 {% if it.data %}<a href="{{ it.data }}">{% if it.data contains 'huggingface.co' %}Hugging Face{% else %}Data{% endif %}</a>{% endif %}
 {% if it.demo %}<a href="{{ it.demo }}">Demo</a>{% endif %}
@@ -10,6 +10,6 @@
 {% if it.poster %}<a href="{{ it.poster }}">Poster</a>{% endif %}
 {% if it.documentation %}<a href="{{ it.documentation }}">Documentation</a>{% endif %}
 {% if it.pdf %}<a href="{{ it.pdf }}">Paper</a>{% endif %}
-{% if it.doi %}<a href="https://doi.org/{{ it.doi }}">DOI</a>{% endif %}
+{% if it.doi %}<a href="https://doi.org/{{ it.doi | remove_first: 'https://doi.org/' }}">DOI</a>{% endif %}
 {% if it.zh %}<a href="{{ it.zh }}" lang="zh-CN" hreflang="zh-CN">中文解读</a>{% endif %}
 </div>

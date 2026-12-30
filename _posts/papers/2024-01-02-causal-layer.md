@@ -1,5 +1,4 @@
 ---
-layout: paper
 categories: papers
 permalink: papers/causal-layer
 id: causal-layer
@@ -16,7 +15,7 @@ authors:
 venue: Proceedings of the Third Conference on Causal Learning and Reasoning
 venue-shorthand: CLeaR
 year: 2024
-url: /papers/agent-ohana
+redirect_to: https://proceedings.mlr.press/v236/feigenbaum24a.html
 pdf: https://proceedings.mlr.press/v236/feigenbaum24a/feigenbaum24a.pdf
 featured: false
 feature-title: Causal Layering

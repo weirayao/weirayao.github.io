@@ -1,0 +1,22 @@
+---
+layout: null
+sitemap: false
+---
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
+  <title>{{ site.title | xml_escape }} — Publications</title>
+  <id>{{ page.url | absolute_url | xml_escape }}</id>
+  <link rel="self" href="{{ page.url | absolute_url | xml_escape }}"/>
+  <link rel="alternate" href="{{ '/#projects' | absolute_url | xml_escape }}"/>
+  <updated>{{ site.categories.papers.first.date | date_to_xmlschema }}</updated>
+  <author><name>{{ site.author.name | xml_escape }}</name></author>
+  {% for paper in site.categories.papers limit:10 %}
+  <entry>
+    <id>{{ paper.id | absolute_url | xml_escape }}</id>
+    <title>{{ paper.title | strip | xml_escape }}</title>
+    <link rel="alternate" href="{{ paper.redirect_to | xml_escape }}"/>
+    <updated>{{ paper.date | date_to_xmlschema }}</updated>
+    {% for author in paper.authors %}<author><name>{{ author | xml_escape }}</name></author>{% endfor %}
+  </entry>
+  {% endfor %}
+</feed>

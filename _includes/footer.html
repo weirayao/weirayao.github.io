@@ -1,1 +1,4 @@
-<footer class="site-footer">{% if page.lang == 'zh-CN' %}© {{ site.time | date: '%Y' }} 姚巍然{% else %}© {{ site.time | date: '%Y' }} Weiran Yao{% endif %}, <a href="mailto:weirayao@gmail.com">weirayao@gmail.com</a></footer>
+<footer class="site-footer">
+  <span>© {{ site.time | date: '%Y' }} {% if page.lang == 'zh-CN' %}姚巍然{% else %}Weiran Yao{% endif %}</span>
+  <a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a>
+</footer>

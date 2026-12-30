@@ -1,0 +1,62 @@
+# Snapshot of public counts. Download figures are cumulative, not monthly.
+# GitHub: api.github.com/repos/{owner}/{repo} → stargazers_count.
+# Hugging Face: /api/{models|datasets}/{id}?expand[]=downloadsAllTime.
+# Citations: Google Scholar counts recorded in resume.pdf, December 2026.
+as_of: "2026-12-30"
+
+cura:
+  name: Cura 1T
+  sketch: true
+  press: Newsweek
+chi-bench:
+  sketch: true
+  downloads: 55676
+  url: https://huggingface.co/datasets/actava/chi-bench
+  name: χ-Bench
+vertex:
+  sketch: true
+  downloads: 11608
+  url: https://huggingface.co/datasets/actava/verticalexploit
+  name: VerticalExploit
+xlam:
+  sketch: true
+  # Sum downloadsAllTime for the 16 official Salesforce xLAM model repos,
+  # including GGUF variants. This excludes the two training datasets below.
+  downloads: 2522101
+  url: https://huggingface.co/Salesforce/models?search=xlam
+  name: xLAM
+  code: xlam-code
+  models: 16
+xlam-code:
+  stars: 643
+  url: https://github.com/SalesforceAIResearch/xLAM
+  name: xLAM
+agentlite:
+  stars: 653
+  url: https://github.com/SalesforceAIResearch/AgentLite
+  name: AgentLite
+edr:
+  sketch: true
+  stars: 1227
+  url: https://github.com/SalesforceAIResearch/enterprise-deep-research
+  name: Enterprise Deep Research
+apigen:
+  downloads: 300856
+  url: https://huggingface.co/datasets/Salesforce/xlam-function-calling-60k
+  name: APIGen
+apigenmt:
+  downloads: 43488
+  url: https://huggingface.co/datasets/Salesforce/APIGen-MT-5k
+  name: APIGen-MT
+retroformer:
+  citations: 200
+  name: Retroformer
+plot:
+  citations: 494
+  name: PLOT
+tdrl:
+  citations: 150
+  name: TDRL
+leap:
+  citations: 154
+  name: LEAP

@@ -1,5 +1,4 @@
 ---
-layout: paper
 categories: papers
 permalink: papers/unlikelihood
 id: unlikelihood
@@ -15,8 +14,8 @@ authors:
 venue: Probabilistic Graphical Model 
 venue-shorthand: PGM
 year: 2024
-url: /papers/unlikelihood
-pdf: https://www.socsci.ru.nl/johank/pgm2024/feigenbaum24-inclAppendix.pdf
+redirect_to: https://proceedings.mlr.press/v246/feigenbaum24a.html
+pdf: https://raw.githubusercontent.com/mlresearch/v246/main/assets/feigenbaum24a/feigenbaum24a.pdf
 featured: false
 feature-title: Unlikelihood of Causal Discovery
 feature-description: Causal Discovery Suffers from Low Precision on All but Extremely Sparse Graphs

@@ -1,5 +1,4 @@
 ---
-layout: paper
 categories: papers
 permalink: papers/battery-risk
 id: battery-risk
@@ -13,7 +12,7 @@ authors:
 venue: Journal of Power Sources
 venue-shorthand: Journal of Power Sources
 year: 2022
-url: /papers/battery-risk
+redirect_to: https://www.sciencedirect.com/science/article/abs/pii/S0378775322010412
 pdf: https://www.sciencedirect.com/science/article/abs/pii/S0378775322010412
 feature-title: Battery Safety
 feature-description: ML Battery Safety Risk Level Classification Model

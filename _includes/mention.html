@@ -1,0 +1,7 @@
+{%- if include.id == 'lattice' -%}
+  {%- assign project = site.data.articles | where: 'id', 'lattice' | first -%}
+  <a{% if page.layout == 'home' %} data-note="lattice"{% endif %} href="{{ project.url }}">{{ project.title }}</a>
+{%- else -%}
+  {%- assign project = site.data.impact[include.id] -%}
+  <span class="mention"><a{% if page.layout == 'home' and project.sketch %} data-note="{{ include.id }}"{% endif %} href="{% include paper-url.html id=include.id %}">{{ project.name }}</a>&nbsp;{% include impact.html id=include.id %}{% if project.code %} {% include impact.html id=project.code %}{% endif %}</span>
+{%- endif -%}

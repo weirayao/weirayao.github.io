@@ -13,7 +13,6 @@
   {% endif %}
   {% assign seo_description = page.description | default: site.description %}
   {% assign seo_url = page.url | replace: "/index.html", "/" | absolute_url %}
-  {% if page.layout == "paper" %}{% assign seo_url = page.id | absolute_url %}{% unless page.description %}{% assign paper_text = page.content | strip_html | normalize_whitespace | strip | truncate: 160 %}{% if paper_text != "" %}{% assign seo_description = paper_text %}{% endif %}{% endunless %}{% endif %}
 
   <title>{{ seo_title | escape }}</title>
   <meta name="description" content="{{ seo_description | escape }}" />
@@ -108,43 +107,14 @@
   </script>
   {% endif %}
 
-  {% if page.article-schema %}
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Article",
-    "headline": {{ page.title | jsonify }},
-    "description": {{ seo_description | jsonify }},
-    "inLanguage": {{ page.lang | default: 'en' | jsonify }},
-    "url": {{ seo_url | jsonify }},
-    "datePublished": {{ page.date | date: "%Y-%m-%d" | jsonify }},
-    "image": {{ portrait_url | jsonify }},
-    "author": { "@type": "Person", "@id": "https://weirayao.github.io/#person", "name": "姚巍然", "alternateName": "Weiran Yao", "url": "https://weirayao.github.io/zh/" }
-  }
-  </script>
-  {% endif %}
-
-  {% if page.layout == "paper" %}
-  <!-- Links each paper to its authors, and to this site's owner -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "ScholarlyArticle",
-    "headline": {{ page.title | jsonify }},
-    "url": {{ seo_url | jsonify }},
-    "datePublished": {{ page.date | date: "%Y" | jsonify }},
-    {% if page.pdf %}"sameAs": {{ page.pdf | replace: "arxiv.org/pdf/", "arxiv.org/abs/" | absolute_url | jsonify }},{% endif %}
-    {% if page.venue %}"isPartOf": { "@type": "CreativeWork", "name": {{ page.venue | jsonify }} },{% endif %}
-    "author": [{% for person in page.authors %}{% if person == "Weiran Yao" %}{ "@type": "Person", "@id": "https://weirayao.github.io/#person", "name": "Weiran Yao", "alternateName": "姚巍然", "url": "https://weirayao.github.io/" }{% else %}{ "@type": "Person", "name": {{ person | jsonify }} }{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}]
-  }
-  </script>
-  {% endif %}
-
   <!-- CSS -->
+  {% if page.layout == "home" %}
+  <link rel="stylesheet" href="{{ '/home.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+  {% else %}
+  <link rel="stylesheet" href="{{ '/styles.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+  {% endif %}
   {% if page.layout == "photo" %}
   <link rel="stylesheet" href="{{ '/photo.css' | relative_url }}?v={{ site.time | date: '%s' }}">
-  {% else %}
-  <link rel="stylesheet" href="{{ site.baseurl }}/styles.css?v={{ site.time | date: "%s" }}">
   {% endif %}
 
   <!-- Icons -->
@@ -162,6 +132,7 @@
   <!-- Feed -->
   {% feed_meta %}
 
+  {% if jekyll.environment == "production" %}
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-YMVTT71WC1"></script>
   <script>
@@ -171,5 +142,6 @@
 
     gtag('config', 'G-YMVTT71WC1');
   </script>
+  {% endif %}
 
 </head>

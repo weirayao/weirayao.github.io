@@ -1,12 +1,12 @@
 
 # # feature-parametric-order: 1000 = inf
 
-- title: "ACTAVA: The Agent Cloud for Production AI"
-  description: "Pioneering Operational Superintelligence — build, improve, operate, and govern AI agents on your own work, and turn it into models you own: Agent Cloud, Model Factory, Lattice, Cura 1T, χ-Bench, and VerticalExploit"
+- title: ACTAVA
+  description: "We build tools for running and evaluating AI agents. Our work includes Cura 1T, χ-Bench and VerticalExploit."
   image: /images/featured/actava.svg
   year: "2026 – Present"
   feature-title: ACTAVA
-  feature-description: The agent cloud for production AI — build, improve, operate, govern
+  feature-description: Infrastructure for running and evaluating AI agents
   feature-order: 0
   url: https://www.actava.ai/
   blog: https://www.actava.ai/news
@@ -16,44 +16,50 @@
   feature-parametric-order: 1000
   apple: true
 
-- title: "SlackAgents: Scalable Collaboration of Multiple AI Agents in Workspaces"
-  description: "Scalable Collaboration for Multiple AI Agents in Workspaces"
+- title: Lattice
+  id: lattice
+  description: "An open-source agent harness for scientific discovery. A swarm of 1,000+ agents can explore different parts of a search space in parallel."
+  year: "Dec 2026 – Present"
+  url: https://github.com/actava-ai/lattice
+  blog: https://www.actava.ai/news/research-search-brings-superintelligence
+  featured: true
+
+- title: SlackAgents
+  description: "A team of agents that can work with people in Slack channels."
   image: /images/featured/slackagents-overview.png
   year: "Jan 2024 – Present"
   feature-title: Slack Agents
   feature-description: Scalable Collaboration for Multiple AI Agents in Workspaces
   feature-order: 1
-  url: /blog/slack-agents
+  url: https://aclanthology.org/2025.emnlp-demos.76/
   featured: true
   parametric-issue: false
   parametric: false
   feature-parametric-order: 1000
   apple: true
 
-- title: "CodeGenie Plan and Execute Agent"
-  description: "Enhancing IDE Productivity through AI Code Planning, Editing, and Execution"
+- title: CodeGenie
+  description: "An IDE assistant that plans code changes, edits files and runs code."
   image: /images/featured/codegenie.png
   year: "Aug 2024 – Present"
   feature-title: CodeGenie Agent
   feature-description: Enhancing IDE Productivity through AI Code Planning, Editing, and Execution
   feature-order: 2
-  url: https://engineering.salesforce.com/codegenie-how-salesforce-leveraged-generative-ai-to-enhance-internal-developer-productivity/?utm_source=socialshare&utm_medium=organic_social&utm_campaign=amer_sfjobs_sfteaw&utm_content=graphic&blaid=6592267
-  blog: https://engineering.salesforce.com/codegenie-how-salesforce-leveraged-generative-ai-to-enhance-internal-developer-productivity/?utm_source=socialshare&utm_medium=organic_social&utm_campaign=amer_sfjobs_sfteaw&utm_content=graphic&blaid=6592267
+  url: https://engineering.salesforce.com/codegenie-how-salesforce-leveraged-generative-ai-to-enhance-internal-developer-productivity/
   featured: true
   parametric-issue: false
   parametric: false
   feature-parametric-order: 1000
   apple: true
 
-- title: "AI for IT Operations: Automatic Cloud Incident Causation Analysis"
-  description: "AIOps Augments SREs' Capabilities for Automating Operations"
+- title: AI for IT Operations
+  description: "Tools that help site reliability engineers trace cloud incidents to their causes."
   image: /images/featured/aiops.png
   year: "Jan 2023 – Dec 2023"
   feature-title: AIOps
   feature-description: AIOps Augments SREs' Capabilities for Automating Operations
   feature-order: 3
-  url: /blog/aiops
-  blog: https://engineering.salesforce.com/aiops-engineering-secrets-revealed-how-ai-and-automation-slash-thousands-of-manual-hours-annually/
+  url: https://engineering.salesforce.com/aiops-engineering-secrets-revealed-how-ai-and-automation-slash-thousands-of-manual-hours-annually/
   featured: true
   parametric-issue: false
   parametric: false

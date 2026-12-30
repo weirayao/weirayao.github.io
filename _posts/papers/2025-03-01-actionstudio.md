@@ -1,8 +1,8 @@
 ---
-layout: paper
 categories: papers
 permalink: papers/actionstudio
 id: actionstudio
+redirect_to: https://arxiv.org/abs/2503.22673
 title: "ActionStudio: A Lightweight Framework for Data and Training of Large Action Models"
 authors:
   - Jianguo Zhang

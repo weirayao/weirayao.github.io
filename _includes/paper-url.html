@@ -1,0 +1,2 @@
+{%- assign work = site.categories.papers | where: 'slug', include.id | first -%}
+{{- work.redirect_to | escape -}}

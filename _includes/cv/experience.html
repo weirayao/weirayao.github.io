@@ -12,5 +12,15 @@
 	{% endfor %}
 </div>
 {% endif %}
-<div class="cv-description">{{ experience.description }}</div>
+{% assign role_text = experience.description %}
+{% for id in experience.highlights %}
+  {% assign highlight = site.data.impact[id].name %}
+  {% unless highlight %}
+    {% assign feature = site.data.articles | where: 'id', id | first %}
+    {% assign highlight = feature.title %}
+  {% endunless %}
+  {% capture mention %}{% include mention.html id=id %}{% endcapture %}
+  {% if highlight %}{% assign role_text = role_text | replace_first: highlight, mention %}{% endif %}
+{% endfor %}
+<div class="cv-description cv-role">{{ role_text }}</div>
 <div class="cv-spacer"></div>

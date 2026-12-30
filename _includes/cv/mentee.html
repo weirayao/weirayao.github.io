@@ -12,7 +12,7 @@
 {% endif %}
 
 {% if mentee.now-position %}
-	<div class="cv-description">Now: {{ mentee.now-position }} at <a href="{{ mentee.now-institution-url }}">{{ mentee.now-institution }}</a></div>
+	<div class="cv-description">Now: {{ mentee.now-position }} at {% if mentee.now-institution-url %}<a href="{{ mentee.now-institution-url }}">{{ mentee.now-institution }}</a>{% else %}{{ mentee.now-institution }}{% endif %}</div>
 {% endif %}
 
 <div class="cv-spacer"></div>

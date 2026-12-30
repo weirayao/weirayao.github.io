@@ -2,31 +2,28 @@
 layout: home
 title: Home
 ---
-<div class="world" id="world">
-<section class="side">
-<a class="intro-photo" href="/photo/"><img src="/images/weiran-yao.jpg" width="1200" height="1200" fetchpriority="high" alt="Weiran Yao (姚巍然), Co-Founder and CTO of ACTAVA"></a>
+{% capture bio %}
+<p>I’m co-founder and CTO of <a href="https://www.actava.ai/">ACTAVA</a>. I work on AI&nbsp;for&nbsp;Science. We built {% include mention.html id="lattice" %}, an open-source agent harness that lets a swarm of 1,000+ agents explore different solutions in parallel.</p>
+<p>I led work on {% include mention.html id="cura" %}, a trillion-parameter model that ranked first on five of six healthcare benchmarks at launch.</p>
+<p>I study how agents fail. On {% include mention.html id="chi-bench" %}, the best of 30 systems completed just 28% of the healthcare tasks. In {% include mention.html id="vertex" %}, agents often used software bugs to finish tasks without telling the user.</p>
+<p>Previously, I led post-training at Salesforce AI Research. I worked on {% include mention.html id="xlam" %}, {% include mention.html id="edr" %} and {% include mention.html id="agentlite" %}. I did my Ph.D. in machine learning at Carnegie Mellon University with <a href="https://www.andrew.cmu.edu/user/kunz1/index.html">Kun Zhang</a>.</p>
+{% endcapture %}
+{% include home/intro.html bio=bio %}
 
-<h1>Weiran Yao <span lang="zh-CN">姚巍然</span></h1>
-
-<p>I am co-founder and CTO of <a href="https://www.actava.ai/">ACTAVA</a>, where we are building the agent cloud for production AI. I work on multi-agent systems, post-training, and benchmarks for long-horizon agents.</p>
-
-<p>Before that I was at Salesforce AI Research, working on multi-agent systems and leading the post-training team. I did my Ph.D. in Machine Learning at Carnegie Mellon University with <a href="https://www.andrew.cmu.edu/user/kunz1/index.html">Kun Zhang</a>.</p>
-
-<p class="profile-links"><a href="/resume.pdf">Resume</a> <a href="/cv.pdf">CV</a> <a href="https://scholar.google.com/citations?user=rr_leUAAAAAJ">Scholar</a> <a href="https://github.com/weirayao">GitHub</a> <a href="https://www.linkedin.com/in/weiranyao">LinkedIn</a> <a href="https://x.com/iscreamnearby">Twitter</a> <a href="mailto:weirayao@gmail.com">Email</a> <a href="/zh/" lang="zh-CN" hreflang="zh-CN">中文</a></p>
-
-<h2>News</h2>
-<ul class="news">
-{% for n in site.data.home.news %}<li><span>{{ n.date }}</span><div>{{ n.text }}</div></li>
-{% endfor %}</ul>
-<p><a href="/cv/#publications">All papers, talks, and press</a></p>
+<section aria-labelledby="news">
+  <h2 id="news">News</h2>
+  <ul class="news">
+    {% for n in site.data.home.news %}
+    <li><time datetime="{{ n.date }}">{{ n.date | append: '-01' | date: '%b %Y' }}</time><span>{{ n.text }}</span></li>
+    {% endfor %}
+  </ul>
 </section>
-<div class="boards" id="projects">
-{% for board in site.data.home.boards %}<section class="board {{ board.key }}">
-<h2>{{ board.name }}</h2>
-<div class="pieces">
-{% for item in board.items %}{% if item.url %}<a class="piece" href="{{ item.url }}" draggable="false"><img src="{{ item.image }}" alt="" draggable="false"><b>{{ item.name }}</b> <span>{{ item.note }}</span></a>
-{% else %}{% assign link = "papers/" | append: item.id %}{% for pub in site.categories.papers %}{% if pub.permalink == link %}<a class="piece" href="{{ pub.url }}" draggable="false"><img src="/images/thumbs/{{ item.id }}.jpg" alt="" draggable="false"><b>{{ item.name }}</b> <span>{% if pub.venue-shorthand contains "Workshop" %}{{ pub.venue-shorthand | replace: " Workshop", "" }} {{ pub.year }} workshop{% else %}{{ pub.venue-shorthand }} {{ pub.year }}{% endif %}</span></a>
-{% endif %}{% endfor %}{% endif %}{% endfor %}</div>
+
+<section id="projects" aria-labelledby="papers">
+  <h2 id="papers">Selected papers</h2>
+  {% for item in site.data.home.papers %}
+    {% assign pub = site.categories.papers | where: "slug", item.id | first %}
+    {% if pub %}{% include home/paper.html %}{% endif %}
+  {% endfor %}
+  <p class="more-work"><a href="/cv/#publications">All papers</a> · <a href="/projects/#engineering">Engineering projects</a> · <a href="/cv/#talks--podcasts">Talks</a> · <a href="/cv/#press">Press</a></p>
 </section>
-{% endfor %}</div>
-</div>

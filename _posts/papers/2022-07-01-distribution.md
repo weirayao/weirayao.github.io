@@ -1,5 +1,4 @@
 ---
-layout: paper
 categories: papers
 permalink: papers/distribution
 id: distribution
@@ -15,7 +14,7 @@ venue: ICML Workshop on Safe Learning for Autonomous Driving
 venue-shorthand: ICML Workshop
 location: Baltimore, Maryland USA
 year: 2022
-url: /papers/distribution
+redirect_to: https://icml.cc/virtual/2022/20892
 pdf: https://arxiv.org/pdf/2212.08729
 talk: https://icml.cc/virtual/2022/20892
 slides: https://slideslive.com/38987757/distributionaware-goal-prediction-and-conformant-modelbased-planning-for-safe-autonomous-driving

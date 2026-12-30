@@ -1,5 +1,4 @@
 ---
-layout: paper
 categories: papers
 permalink: papers/condition
 id: condition
@@ -15,7 +14,7 @@ authors:
 venue: "International Conference on Prognostics and Health Management"
 venue-shorthand: PHM
 year: 2018
-url: /papers/condition
+redirect_to: https://doi.org/10.1109/ICPHM.2018.8448864
 pdf: https://ieeexplore.ieee.org/abstract/document/8448864
 doi: https://doi.org/10.1109/ICPHM.2018.8448864
 featured: false

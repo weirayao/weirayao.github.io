@@ -1,8 +1,13 @@
-{% assign zh = false %}{% if page.lang == 'zh-CN' %}{% assign zh = true %}{% endif %}<header class="masthead">
-  <a class="home-link" href="{% if zh %}/zh/{% else %}/{% endif %}">Weiran Yao <span lang="zh-CN">姚巍然</span></a>
+{% assign zh = false %}{% if page.lang == 'zh-CN' %}{% assign zh = true %}{% endif %}
+<header class="masthead">
+  <a class="home-link" href="{% if zh %}/zh/{% else %}/{% endif %}">
+    {% include icon.html name="back" %}
+    {% if zh %}姚巍然{% else %}Weiran Yao{% endif %}
+  </a>
   <nav aria-label="{% if zh %}主导航{% else %}Main{% endif %}">
     <a href="/resume.pdf">{% if zh %}简历{% else %}Resume{% endif %}</a>
     <a href="/cv/"{% if page.url == '/cv/' %} aria-current="page"{% endif %}>{% if zh %}完整履历{% else %}CV{% endif %}</a>
-    {% if zh %}<a href="/" hreflang="en" lang="en">English</a>{% else %}<a href="/zh/" hreflang="zh-CN" lang="zh-CN">中文</a>{% endif %}
+    {% if page.layout == 'photo' %}<a href="mailto:{{ site.author.email }}">{% if zh %}邮件{% else %}Email{% endif %}</a>{% endif %}
+    {% if zh %}<a href="/{% if page.layout == 'photo' %}photo/{% endif %}" hreflang="en" lang="en">English</a>{% else %}<a href="/zh/{% if page.layout == 'photo' %}photo/{% endif %}" hreflang="zh-CN" lang="zh-CN">中文</a>{% endif %}
   </nav>
 </header>

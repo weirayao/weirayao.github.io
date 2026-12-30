@@ -1,0 +1,28 @@
+<button class="copy" type="button" hidden aria-live="polite">
+  {% include icon.html name="copy" %}<span>{{ include.label }}</span>
+</button>
+<script>
+  (() => {
+    const button = document.currentScript.previousElementSibling;
+    const label = button.querySelector('span');
+    const original = label.textContent;
+    const content = document.getElementById('{{ include.id }}');
+    let reset;
+    button.hidden = false;
+    button.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(content.textContent.trim());
+        label.textContent = '{% if page.lang == "zh-CN" %}已复制{% else %}Copied{% endif %}';
+      } catch {
+        const range = document.createRange();
+        range.selectNodeContents(content);
+        const selection = window.getSelection();
+        selection.removeAllRanges();
+        selection.addRange(range);
+        label.textContent = '{% if page.lang == "zh-CN" %}已选中，请手动复制{% else %}Selected for copying{% endif %}';
+      }
+      clearTimeout(reset);
+      reset = setTimeout(() => { label.textContent = original; }, 2500);
+    });
+  })();
+</script>

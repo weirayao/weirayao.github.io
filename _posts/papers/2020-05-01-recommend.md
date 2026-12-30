@@ -1,5 +1,4 @@
 ---
-layout: paper
 categories: papers
 permalink: papers/recommend
 id: recommend
@@ -10,7 +9,7 @@ authors:
 venue: "Transportation Research Record: Journal of the Transportation Research Board"
 venue-shorthand: TRR
 year: 2020
-url: /papers/recommend
+redirect_to: https://doi.org/10.1177/0361198120917668
 pdf: https://journals.sagepub.com/doi/abs/10.1177/0361198120917668
 doi: https://doi.org/10.1177/0361198120917668
 featured: false
