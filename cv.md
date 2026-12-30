@@ -5,16 +5,12 @@ permalink: cv/
 description: "Resume and CV of Weiran Yao (姚巍然), Co-Founder and CTO of ACTAVA: roles, publications, talks, press, and patents. Download the one-page resume or two-page CV."
 ---
 
-<h1 id="cv-title">Curriculum vitae</h1>
+<h1 id="cv-title">Weiran Yao <span lang="zh-CN">(姚巍然)</span></h1>
 
-<p id="cv-subtitle">Weiran Yao (<span lang="zh-CN">姚巍然</span>), Co-Founder and CTO at ACTAVA</p>
+<p id="cv-subtitle">Co-Founder and CTO, ACTAVA</p>
 
-<div class="buttons">
-  <a class="button is-main" href="/resume.pdf">Resume <span>PDF, 1 page</span></a>
-  <a class="button" href="/cv.pdf">CV <span>PDF, 2 pages</span></a>
-</div>
+<p>PDF versions: <a href="/resume.pdf"><b>Resume</b></a> (1 page), <a href="/cv.pdf"><b>CV</b></a> (2 pages).</p>
 
-<div class="cv-intro">This page has more detail than either PDF, including talks, press, and mentoring. There is also a <a href="/photo/">photo and short bio</a>, in English and <a href="/zh/photo/" lang="zh-CN" hreflang="zh-CN">中文</a>.</div>
 
 ## Work Experience
 

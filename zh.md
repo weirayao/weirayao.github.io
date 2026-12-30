@@ -16,10 +16,7 @@ person-schema: true
 
 姚巍然（Weiran Yao）是 [ACTAVA](https://www.actava.ai/) 联合创始人兼首席技术官（CTO），负责 AI 智能体的部署与评测。他曾在 Salesforce AI Research 从事大模型和智能体研究，在卡内基梅隆大学师从张坤教授，研究因果表征学习。
 
-<div class="buttons">
-  <a class="button is-main" href="/resume.pdf">简历 <span>英文 PDF，1 页</span></a>
-  <a class="button" href="/cv.pdf">完整履历 <span>英文 PDF，2 页</span></a>
-</div>
+<p>英文 PDF：<a href="/resume.pdf"><b>简历</b></a>（1 页），<a href="/cv.pdf"><b>完整履历</b></a>（2 页）</p>
 
 ## 代表工作
 

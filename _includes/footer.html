@@ -1,10 +1,1 @@
-<footer class="site-footer">
-  <a class="footer-mail" href="mailto:weirayao@gmail.com">weirayao@gmail.com</a>
-  <nav aria-label="{% if page.lang == 'zh-CN' %}个人主页{% else %}Profiles{% endif %}">
-    <a href="https://scholar.google.com/citations?user=rr_leUAAAAAJ">Google Scholar</a>
-    <a href="https://github.com/weirayao">GitHub</a>
-    <a href="https://huggingface.co/weirayao">Hugging Face</a>
-    <a href="https://www.linkedin.com/in/weiranyao">LinkedIn</a>
-    <a href="https://x.com/iscreamnearby">X</a>
-  </nav>
-</footer>
+<footer class="site-footer">{% if page.lang == 'zh-CN' %}© {{ site.time | date: '%Y' }} 姚巍然{% else %}© {{ site.time | date: '%Y' }} Weiran Yao{% endif %}, <a href="mailto:weirayao@gmail.com">weirayao@gmail.com</a></footer>

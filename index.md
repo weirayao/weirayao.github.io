@@ -2,65 +2,42 @@
 layout: home
 title: Home
 ---
-<section class="hero">
-  <div class="hero-text">
-    <h1>Weiran Yao <span lang="zh-CN">姚巍然</span></h1>
-    <p class="hero-role">Co-Founder and CTO at <a href="https://www.actava.ai/">ACTAVA</a></p>
-    <p class="hero-lead">I build multi-agent systems, train large models on data drawn from their failures, and design benchmarks that show where frontier agents break.</p>
-    <div class="buttons">
-      <a class="button is-main" href="/resume.pdf">Resume <span>1 page</span></a>
-      <a class="button" href="/cv.pdf">CV <span>2 pages</span></a>
-    </div>
-    <nav class="links" aria-label="Contact and profiles">
-      <a href="mailto:weirayao@gmail.com">Email</a>
-      <a href="https://scholar.google.com/citations?user=rr_leUAAAAAJ">Google Scholar</a>
-      <a href="https://github.com/weirayao">GitHub</a>
-      <a href="https://www.linkedin.com/in/weiranyao">LinkedIn</a>
-      <a href="https://x.com/iscreamnearby">X</a>
-      <a href="/zh/" lang="zh-CN" hreflang="zh-CN">中文简介</a>
-    </nav>
-  </div>
-  <a class="hero-photo" href="/photo/">
-    <img src="/images/weiran-yao.jpg" width="1200" height="1200" fetchpriority="high" alt="Weiran Yao (姚巍然), Co-Founder and CTO of ACTAVA">
-    <span>Photo and bio</span>
-  </a>
-</section>
-
-<section class="work" aria-labelledby="work">
-  <div class="section-head">
-    <h2 id="work">What I've built, and how far it gets</h2>
-    <p>Every bar uses the same 0 to 100 scale. Each project is measured on its own benchmark, so compare within a row, not between rows.</p>
-  </div>
-  {% for group in site.data.work %}
-  <div class="group">
-    <div class="group-head">
-      <h3><a href="{{ group.url }}">{{ group.place }}</a></h3>
-      <p>{{ group.role }}</p>
-      <p>{{ group.years }}</p>
-    </div>
-    {% for item in group.items %}
-    <article class="item">
-      <div class="item-text">
-        <h4><a href="{{ item.url }}">{{ item.name }}</a>{% if item.venue %} <span>{{ item.venue }}</span>{% endif %}</h4>
-        <p>{{ item.text }}</p>
-        <div class="links">{% for l in item.links %}<a href="{{ l.url }}">{{ l.label }}</a>{% endfor %}</div>
-      </div>
-      <div class="item-result">
-        {% for bar in item.bars %}{% include bar.html bar=bar %}{% endfor %}
-        {% if item.note %}<p class="note">{{ item.note }}</p>{% endif %}
-      </div>
-    </article>
-    {% endfor %}
-  </div>
-  {% endfor %}
-  <p class="more"><a href="/cv/#publications">See all publications</a></p>
-</section>
-
-<section class="about" aria-labelledby="about">
-  <h2 id="about">About</h2>
+<div class="intro">
+  <a class="intro-photo" href="/photo/"><img src="/images/weiran-yao.jpg" width="1200" height="1200" fetchpriority="high" alt="Weiran Yao (姚巍然), Co-Founder and CTO of ACTAVA"></a>
   <div>
-    <p>I co-founded <a href="https://www.actava.ai/">ACTAVA</a>, the agent cloud for production AI, and serve as its CTO. We are working toward Operational Superintelligence: AI that learns through experience, masters complex knowledge work, and keeps improving. Before that I led the post-training team at Salesforce AI Research, where I worked on multi-agent systems, Agentforce, and large action models.</p>
-    <p>I hold a Ph.D. in Machine Learning from Carnegie Mellon University, advised by <a href="https://www.andrew.cmu.edu/user/kunz1/index.html">Kun Zhang</a>. My papers have over 3,400 citations. I hold 13 U.S. patents and patent applications, and serve on program committees for NeurIPS, ICML, ICLR, and ACL.</p>
-    <p>My work has been covered by <a href="https://www.newsweek.com/have-health-cares-ai-ambitions-hit-a-reliability-wall-12235130">Newsweek</a> and <a href="https://www.healthcareitnews.com/news/why-johns-hopkins-benchmarking-ai-agents-deployment">Healthcare IT News</a>. You can watch my talks on <a href="https://www.salesforce.com/plus/experience/dreamforce_2024/series/the_future_of_ai_at_dreamforce_2024/episode/episode-s1e21?t=1667">large action models at Dreamforce</a> and <a href="https://www.youtube.com/watch?v=-z22izsRLMM">DEI at CAMEL-AI</a>, or listen in Chinese on the <span lang="zh-CN">AI实话实说</span> podcast (<a href="https://podcasts.apple.com/us/podcast/id1866394063?i=1000772446208">episode 5</a>, <a href="https://podcasts.apple.com/us/podcast/id1866394063?i=1000773328216">episode 6</a>). I also write on this <a href="/blog/">blog</a>.</p>
+    <h1>Weiran Yao <span lang="zh-CN">(姚巍然)</span></h1>
+    <p class="email">Email: <a href="mailto:weirayao@gmail.com">weirayao@gmail.com</a></p>
+    <p>I am co-founder and CTO of <img class="logo" src="/images/actava-icon.svg" alt=""> <a href="https://www.actava.ai/">ACTAVA</a>, where we are building the agent cloud for production AI. I work on multi-agent systems, post-training, and benchmarks for long-horizon agents.</p>
+    <p>Before that I was at <img class="logo" src="/images/salesforce.svg" alt=""> Salesforce AI Research, where I worked on multi-agent systems and later led the post-training team. I did my Ph.D. in Machine Learning at <img class="logo" src="/images/cmu.png" alt=""> Carnegie Mellon University with <a href="https://www.andrew.cmu.edu/user/kunz1/index.html">Kun Zhang</a>, on causal representation learning.</p>
   </div>
-</section>
+</div>
+
+<p class="profile-links"><a href="/resume.pdf"><b>Resume</b></a> / <a href="/cv.pdf"><b>CV</b></a> / <a href="https://scholar.google.com/citations?user=rr_leUAAAAAJ">Google Scholar</a> / <a href="https://github.com/weirayao">GitHub</a> / <a href="https://www.linkedin.com/in/weiranyao">LinkedIn</a> / <a href="https://x.com/iscreamnearby">Twitter</a> / <a href="/zh/" lang="zh-CN" hreflang="zh-CN">中文</a></p>
+
+<h2>News</h2>
+<ul class="news">
+{% for n in site.data.home.news %}<li>[<b>{{ n.date }}</b>] {{ n.text }}</li>
+{% endfor %}</ul>
+
+<h2 id="publications">Selected publications</h2>
+<p>* equal contribution, † corresponding author. The rest are in my <a href="/cv/#publications">full list</a> and on <a href="https://scholar.google.com/citations?user=rr_leUAAAAAJ">Google Scholar</a>.</p>
+{% for entry in site.data.home.papers %}{% assign link = "papers/" | append: entry.id %}{% for pub in site.categories.papers %}{% if pub.permalink == link %}{% include paper-row.html %}{% endif %}{% endfor %}{% endfor %}
+
+<h2>Systems</h2>
+<ul>
+<li><a href="https://www.actava.ai/">ACTAVA Agent Cloud</a>: runs thousands of agents at once, with testing before release and tracing for every step.</li>
+<li><a href="https://github.com/actava-ai/lattice">Lattice</a>: open-source harness that spreads one research project across 1,000+ coding agents.</li>
+<li><a href="/blog/slack-agents">SlackAgents</a>: agents that work together in Slack.</li>
+<li><a href="https://engineering.salesforce.com/codegenie-how-salesforce-leveraged-generative-ai-to-enhance-internal-developer-productivity/">CodeGenie</a>: Salesforce's internal coding agent.</li>
+<li><a href="/blog/aiops">AIOps</a>: root cause analysis for cloud incidents.</li>
+</ul>
+
+<h2>Talks and podcasts</h2>
+<ul>
+<li>AI实话实说 podcast, in Chinese: <a href="https://podcasts.apple.com/us/podcast/id1866394063?i=1000772446208">episode 5</a> on leaving Salesforce to start a company, and <a href="https://podcasts.apple.com/us/podcast/id1866394063?i=1000773328216">episode 6</a> on whether healthcare agents can do real work. 2026.</li>
+<li><a href="https://www.salesforce.com/plus/experience/dreamforce_2024/series/the_future_of_ai_at_dreamforce_2024/episode/episode-s1e21?t=1667">Large action models in a multi-agent world</a>, Dreamforce, 2024.</li>
+<li><a href="https://www.youtube.com/watch?v=-z22izsRLMM">Diversity Empowers Intelligence</a>, CAMEL-AI workshop, 2024.</li>
+</ul>
+
+<h2>Service</h2>
+<p>I serve on the program committees of NeurIPS, ICML, ICLR, and ACL. I also hold 13 U.S. patents and patent applications.</p>

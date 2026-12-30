@@ -1,11 +1,11 @@
 :root {
-  --ink: #14243b;
-  --body: #38475c;
-  --quiet: #58687a;
-  --accent: #1059b5;
+  --ink: #222;
+  --body: #333;
+  --quiet: #666;
+  --accent: #1a5fb4;
   --rule: #dce1e7;
   --gap: clamp(2rem, 6vw, 5.25rem);
-  font: 100%/1.55 "Avenir Next", Avenir, "Segoe UI", Roboto, "Helvetica Neue", "PingFang SC", "Microsoft YaHei", sans-serif;
+  font: 100%/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", "PingFang SC", "Microsoft YaHei", sans-serif;
   color: var(--ink);
   background: #fff;
   -webkit-text-size-adjust: 100%;
@@ -55,24 +55,21 @@ figcaption span:last-child { font-variant-numeric: tabular-nums; }
   display: flex;
   align-items: center;
   gap: .85rem;
-  font-size: .78rem;
+  font-size: 1rem;
   line-height: 1.3;
-  font-weight: 650;
-  letter-spacing: .13em;
-  text-transform: uppercase;
-  color: var(--accent);
+  font-weight: 600;
+  color: var(--quiet);
 }
-.label:before { content: ""; height: 2px; width: 1.8rem; background: currentColor; }
 h1 {
   display: flex;
   align-items: baseline;
   flex-wrap: wrap;
   gap: .4rem .32em;
   margin: 1.1rem 0 .5rem;
-  font-size: clamp(2.75rem, 5.1vw, 4.4rem);
+  font-size: clamp(2.1rem, 3.6vw, 2.8rem);
   line-height: 1.1;
   font-weight: 650;
-  letter-spacing: -.043em;
+  letter-spacing: -.01em;
 }
 h1 span { color: var(--quiet); font-weight: 450; font-size: .43em; letter-spacing: .045em; }
 .role { font-size: clamp(1.12rem, 1.7vw, 1.4rem); letter-spacing: -.02em; }
@@ -119,7 +116,7 @@ footer { padding: 1rem 0 2rem; color: var(--quiet); flex-wrap: wrap; row-gap: 0;
 
 @media (max-width: 58rem) {
   article { grid-template-columns: 40fr 60fr; column-gap: 2rem; }
-  h1 { font-size: clamp(2.4rem, 5.3vw, 3.1rem); }
+  h1 { font-size: 2.2rem; }
   .actions { gap: .6rem; }
   button, .download { padding-inline: .85rem; }
   figcaption { font-size: .75rem; flex-wrap: wrap; }
@@ -132,7 +129,7 @@ footer { padding: 1rem 0 2rem; color: var(--quiet); flex-wrap: wrap; row-gap: 0;
   nav, footer { column-gap: .95rem; }
   article { display: flex; flex-direction: column; margin: 2rem 0 .75rem; }
   .identity { order: -1; align-self: stretch; margin-bottom: 1.5rem; }
-  h1 { font-size: clamp(2.28rem, 9.7vw, 3.45rem); margin: .8rem 0 .45rem; }
+  h1 { font-size: 2.1rem; margin: .8rem 0 .45rem; }
   .role { font-size: 1.1rem; }
   figure { width: 100%; }
   .bio { display: flex; flex-direction: column; padding: 1rem 0 1.75rem; }

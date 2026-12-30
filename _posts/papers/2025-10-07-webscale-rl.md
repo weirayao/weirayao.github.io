@@ -27,6 +27,8 @@ pdf: https://arxiv.org/pdf/2510.06499
 code: https://github.com/SalesforceAIResearch/PretrainRL-pipeline
 featured: false
 selected: true
+figure: /images/papers/25-webscale-rl-iclr.png
+caption: "The Webscale-RL pipeline turns pre-training documents into verifiable question-answer pairs for RL."
 type: conference
 bibtex: |-
 

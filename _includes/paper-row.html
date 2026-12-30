@@ -1,0 +1,8 @@
+{% assign n = pub.authors | size %}<div class="paper-row">
+  <a class="paper-thumb" href="{{ pub.url }}" tabindex="-1" aria-hidden="true"><img src="/images/thumbs/{{ entry.id }}.jpg" alt="" loading="lazy"></a>
+  <div>
+    <a class="paper-title" href="{{ pub.url }}">{{ pub.title }}</a>
+    <div class="paper-by">{% for person in pub.authors %}{% if n > 16 and forloop.index > 3 and person != "Weiran Yao" %}{% if forloop.index == 4 %}…, {% endif %}{% continue %}{% endif %}{% if person == "Weiran Yao" %}<b>Weiran Yao</b>{% else %}{{ person }}{% endif %}{% if pub.equal-contribution contains person %}*{% endif %}{% if pub.corresponding-author contains person %}†{% endif %}{% if n > 16 and person == "Weiran Yao" %}{% unless forloop.last %}, et al.{% endunless %}{% else %}{% unless forloop.last %}, {% endunless %}{% endif %}{% endfor %}</div>
+    <div class="paper-links"><b>{{ pub.venue-shorthand }} {{ pub.year }}</b>{% if entry.note %} <span class="hot">({{ entry.note }})</span>{% endif %}{% if pub.blog %} | <a href="{{ pub.blog }}">Website</a>{% endif %}{% if pub.code %} | <a href="{{ pub.code }}">{% if pub.code contains 'huggingface.co' %}Model{% else %}Code{% endif %}</a>{% endif %}{% if pub.data %} | <a href="{{ pub.data }}">Dataset</a>{% endif %}{% if pub.talk %} | <a href="{{ pub.talk }}">Talk</a>{% endif %} | <a href="{{ pub.pdf }}">Paper</a></div>
+  </div>
+</div>
