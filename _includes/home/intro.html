@@ -11,9 +11,10 @@
   <nav aria-label="{% if zh %}简历和个人主页{% else %}Documents and profiles{% endif %}">
     <a href="/resume.pdf">{% if zh %}简历{% else %}Resume{% endif %}</a>
     <a href="/cv.pdf">{% if zh %}完整履历{% else %}CV{% endif %}</a>
-    <a href="https://scholar.google.com/citations?user=rr_leUAAAAAJ">Google Scholar</a>
+    <a href="https://scholar.google.com/citations?user=rr_leUAAAAAJ">{% if zh %}谷歌学术{% else %}Google Scholar{% endif %}</a>
     <a href="https://github.com/weirayao">GitHub</a>
     <a href="https://x.com/iscreamnearby">X</a>
+    <a href="{{ site.author.rednote | escape }}" lang="zh-CN" title="Rednote">小红书</a>
     <a href="https://www.linkedin.com/in/weiranyao">LinkedIn</a>
     {% if zh %}<a href="/" lang="en" hreflang="en">English</a>{% else %}<a href="/zh/" lang="zh-CN" hreflang="zh-CN">中文</a>{% endif %}
   </nav>

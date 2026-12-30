@@ -33,14 +33,18 @@
   a { white-space: nowrap; }
   > :is(a, button):not(:first-child)::before { content: '/'; color: #585858; display: inline-block; margin-inline: .62rem; }
 }
-.intro nav { justify-content: center; }
+.intro nav {
+  justify-content: center;
+  a { min-width: 24px; line-height: 24px; }
+  a:not(:first-child)::before { margin-inline: .26rem; }
+}
 .more-work a { display: inline-block; line-height: 1.8; }
 .home:lang(zh) {
   .bio, ul { font-size: 1.07rem; line-height: 1.72; }
   ul { padding-left: 1.4rem; }
   li + li { margin-top: .4rem; }
   ul + p { margin-top: .85rem; }
-  .intro nav a:not(:first-child)::before { margin-inline: .38rem; }
+  .intro nav a:not(:first-child)::before { margin-inline: .35rem; }
 }
 .news {
   list-style: none;
@@ -68,7 +72,6 @@
 }
 @media (max-width: 60rem) {
   .intro { grid-template-columns: minmax(0, 1fr) 29%; column-gap: 5%; }
-  .intro nav a:not(:first-child)::before { margin-inline: .4rem; }
 }
 @media (max-width: 51rem) {
   .home main { max-width: 39rem; margin-top: 2rem; }
@@ -85,7 +88,15 @@
   .home section + section { margin-top: 2.05rem; }
   .home h2 { font-size: 1.42rem; }
   .intro { grid-template-columns: 1fr 20%; }
-  .intro nav { font-size: .94rem; column-gap: 1.15rem; }
+  .intro nav {
+    display: grid;
+    grid-template-columns: repeat(4, max-content);
+    justify-content: space-between;
+    max-width: 24rem;
+    text-align: left;
+    font-size: .94rem;
+    a { line-height: 1.95rem; }
+  }
   .intro nav a:not(:first-child)::before { display: none; }
   .news li { grid-template-columns: 5.4rem 1fr; }
   .news time { font-size: .85rem; padding-top: .13rem; }
