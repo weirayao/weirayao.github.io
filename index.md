@@ -12,8 +12,9 @@ title: Home
 
 <p class="profile-links"><a href="/resume.pdf">Resume</a> <a href="/cv.pdf">CV</a> <a href="https://scholar.google.com/citations?user=rr_leUAAAAAJ">Scholar</a> <a href="https://github.com/weirayao">GitHub</a> <a href="https://www.linkedin.com/in/weiranyao">LinkedIn</a> <a href="https://x.com/iscreamnearby">Twitter</a> <a href="mailto:weirayao@gmail.com">Email</a> <a href="/zh/" lang="zh-CN" hreflang="zh-CN">中文</a></p>
 
-<h2 id="publications">Papers</h2>
+<h2 id="projects">Projects</h2>
 <ul class="papers">
+<li><a href="https://www.actava.ai/">ACTAVA: The Agent Cloud for Production AI</a> <span>2026 – now</span></li>
 {% for entry in site.data.home %}{% assign link = "papers/" | append: entry.id %}{% for pub in site.categories.papers %}{% if pub.permalink == link %}<li><a href="{{ pub.url }}">{{ entry.name }}</a> <span>{{ pub.venue-shorthand | replace: " Workshop", "" }} {{ pub.year }}{% if pub.venue-shorthand contains "Workshop" %} workshop{% endif %}</span></li>
 {% endif %}{% endfor %}{% endfor %}<li><a href="/cv/#publications">All papers, talks, and press</a></li>
 </ul>
