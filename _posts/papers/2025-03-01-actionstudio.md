@@ -22,8 +22,8 @@ authors:
   - Silvio Savarese
   - Caiming Xiong
 
-venue: arXiv
-venue-shorthand: arXiv
+venue: Conference on Empirical Methods in Natural Language Processing
+venue-shorthand: EMNLP
 year: 2025
 pdf: https://arxiv.org/pdf/2503.22673
 feature-title: ActionStudio

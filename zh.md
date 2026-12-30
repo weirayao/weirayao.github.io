@@ -2,7 +2,7 @@
 layout: page
 title: 姚巍然（Weiran Yao）
 seo-title: 姚巍然（Weiran Yao）- ACTAVA 联合创始人兼 CTO
-description: 姚巍然（Weiran Yao），ACTAVA 联合创始人兼 CTO，卡内基梅隆大学机器学习博士，曾任 Salesforce AI Research 研究技术负责人。主导万亿参数医疗大模型 Cura 1T、智能体基准 χ-Bench 与 VerticalExploit。
+description: 姚巍然（Weiran Yao），ACTAVA 联合创始人兼 CTO，卡内基梅隆大学机器学习博士，曾任 Salesforce AI Research 研究科学家经理。主导万亿参数医疗大模型 Cura 1T、智能体基准 χ-Bench 与 VerticalExploit。
 permalink: zh/
 lang: zh-CN
 photo-alt: 姚巍然（Weiran Yao），ACTAVA 联合创始人兼首席技术官
@@ -27,9 +27,9 @@ person-schema: true
 ## 经历
 
 - ACTAVA 联合创始人兼 CTO。
-- 曾任 Salesforce AI Research 研究技术负责人，参与 [xLAM](/papers/xlam) 系列大动作模型、[APIGen](/papers/apigen)、Agentforce 与 [Webscale-RL](/papers/webscale-rl) 等工作。
+- 曾任 Salesforce AI Research 研究科学家经理，参与 [xLAM](/papers/xlam) 系列大动作模型、[APIGen](/papers/apigen)、Agentforce 与 [Webscale-RL](/papers/webscale-rl) 等工作。
 - 卡内基梅隆大学（CMU）机器学习博士，导师为张坤（Kun Zhang）教授。
-- 发表论文 70 余篇，拥有 13 项美国专利。
+- 论文发表于 NeurIPS、ICML、ICLR 等会议，被引用 3400 余次；拥有 13 项美国专利及专利申请。
 
 ## 中文文章
 

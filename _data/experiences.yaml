@@ -2,7 +2,7 @@
   location: "Pleasanton, CA"
   position: Co-Founder and CTO
   group: "AI"
-  year: "2025 — Present"
+  year: "Jan 2026 — Present"
   description: "Co-founded ACTAVA, the agent cloud for production AI, pioneering Operational Superintelligence. I lead agentic infrastructure that transforms business intent into production AI systems: the Agent Cloud for running thousands of agents with built-in assurance, Model Factory for turning production work into specialized models customers own, and the open-source Lattice agent harness. I also lead Cura 1T, our one-trillion-parameter healthcare model trained through recursive self-improvement, and the χ-Bench and VerticalExploit benchmarks."
   institution-url: https://www.actava.ai/
   group-url: https://www.actava.ai/
@@ -10,9 +10,9 @@
 
 - institution: Salesforce
   location: "Palo Alto, CA"
-  position: Research Manager, Post-Training
+  position: Research Scientist Manager, Post-Training
   group: "AI Research"
-  year: "Nov 2024 — 2025"
+  year: "Nov 2024 — Dec 2025"
   description: "Led the post-training team at Salesforce AI Research, driving cross-functional initiatives for agentic AI and multi-agent orchestration. Shipped the xLAM family of function-calling models and the synthetic data pipelines behind APIGen, APIGen-MT, and AgentOhana, and scaled RL data to pretraining levels with Webscale-RL."
   institution-url: https://www.salesforceairesearch.com/
   group-url: https://www.salesforceairesearch.com/

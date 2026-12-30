@@ -11,8 +11,8 @@ authors:
   - Weiran Yao
   - Eric Nyberg
   - Jean Og
-venue: International Conference on Machine Learning
-venue-shorthand: ICML
+venue: ICML Workshop on Safe Learning for Autonomous Driving
+venue-shorthand: ICML Workshop
 location: Baltimore, Maryland USA
 year: 2022
 url: /papers/distribution
@@ -25,7 +25,7 @@ feature-title: Learning to Drive
 feature-description: Distribution-aware Goal Prediction and Conformant Model-based Planning for Safe Autonomous Driving
 selected: true
 type: conference
-award: Best Paper Award
+award: Best Paper Award (workshop)
 bibtex: |-
 
     @article{francis2022distribution,

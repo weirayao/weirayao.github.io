@@ -47,11 +47,11 @@ title: Home
 	</div>
 	<div style="height: 1rem"></div>
 	<div>
-		Previously I was a Research Technical Lead at <img class="intro-logo" style="width: 19px; padding-bottom: 5px;" src="/images/salesforce.svg"> Salesforce AI Research, contributing to large-scale <span class="cv-ai">model pre-training</span>, <span class="cv-ai">reinforcement learning</span>, <span class="cv-ai">data infrastructure</span>, and <span class="cv-vis">multi-agent systems</span>. My work there includes the <a href="/papers/xlam"><span class="cv-ai">xLAM</span></a> family of large action models, <a href="/papers/apigen"><span class="cv-ai">APIGen</span></a>, <span class="cv-vis">Agentforce</span>, and <a href="/papers/webscale-rl"><span class="cv-ai">Webscale-RL</span></a>.
+		Previously I was a Research Scientist Manager at <img class="intro-logo" style="width: 19px; padding-bottom: 5px;" src="/images/salesforce.svg"> Salesforce AI Research, contributing to large-scale <span class="cv-ai">model pre-training</span>, <span class="cv-ai">reinforcement learning</span>, <span class="cv-ai">data infrastructure</span>, and <span class="cv-vis">multi-agent systems</span>. My work there includes the <a href="/papers/xlam"><span class="cv-ai">xLAM</span></a> family of large action models, <a href="/papers/apigen"><span class="cv-ai">APIGen</span></a>, <span class="cv-vis">Agentforce</span>, and <a href="/papers/webscale-rl"><span class="cv-ai">Webscale-RL</span></a>.
 	</div>
 	<div style="height: 1rem"></div>
 	<div>
-		I hold a Ph.D. in Machine Learning from <img class="intro-logo" style="width: 19px; padding-bottom: 5px;" src="/images/cmu.png"> Carnegie Mellon University, where I was advised by <a href="https://www.andrew.cmu.edu/user/kunz1/index.html">Dr. Kun Zhang</a>. I have authored over 70 research papers, hold 13 U.S. patents, and serve on program committees for leading AI conferences, including NeurIPS, ICML, ICLR, and ACL.
+		I hold a Ph.D. in Machine Learning from <img class="intro-logo" style="width: 19px; padding-bottom: 5px;" src="/images/cmu.png"> Carnegie Mellon University, where I was advised by <a href="https://www.andrew.cmu.edu/user/kunz1/index.html">Dr. Kun Zhang</a>. I have published at NeurIPS, ICML, and ICLR, with over 3,400 citations, hold 13 U.S. patents and patent applications, and serve on program committees for leading AI conferences, including NeurIPS, ICML, ICLR, and ACL.
 	</div>
 	<div style="height: 1rem"></div>
 	<div>

@@ -19,9 +19,9 @@ authors:
 corresponding-author:
   - Huan Wang
   - Weiran Yao
-venue: arXiv
-venue-shorthand: arXiv
-year: 2025
+venue: International Conference on Learning Representations
+venue-shorthand: ICLR
+year: 2026
 url: /papers/webscale-rl
 pdf: https://arxiv.org/pdf/2510.06499
 code: https://huggingface.co/datasets/Salesforce/Webscale-RL
